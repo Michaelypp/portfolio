@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">UI &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Sites &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -390,10 +390,23 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #ui{background:var(--deep)}
 #ui .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 #ui .card{background:var(--bg)}
+#ui .wide{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);margin-bottom:20px}
+#ui .wide img{height:100%;object-fit:cover;object-position:top left}
+@media(max-width:960px){#ui .wide{grid-template-columns:1fr}}
 @media(max-width:960px){#ui .grid{grid-template-columns:1fr}}
 </style>
 <section id="ui" class="band"><div class="wrap">
-<div class="head"><div><p class="lab">UI &amp; tools</p><h2>Interfaces that work in the browser</h2><p>Hand-coded front ends: state, undo, saving and input, not just layout.</p></div></div>
+<div class="head"><div><p class="lab">Websites, extensions &amp; tools</p><h2>Things that work in the browser</h2><p>Hand-coded sites, a Chrome extension and bookmarklets: state, saving and input, not just layout.</p></div></div>
+<article class="card wide">
+<img src="img/fdo.jpg" width="1280" height="720" alt="Find da one: a red and black page titled 捡漏猎手 with tabs for card search, nearby secondhand, non-expert sellers and bookmarklets, and cards with price caps and eBay buttons">
+<div class="body">
+<h3>Find da one</h3>
+<p class="meta">Website + 2 bookmarklets · HTML, CSS, JavaScript · Dec 2026</p>
+<p>A one-page deal finder with a Chinese interface. One click searches eBay, Fanatics Collect, Whatnot, Mercari and other marketplaces for underpriced basketball cards, such as redemption cards whose titles leave out the parallel. Another tab finds secondhand goods within 5 to 50 miles of your location, and a third goes where non-collectors sell: local marketplaces, estate auctions and thrift stores.</p>
+<p>It also ships two bookmarklets. One sorts an eBay results page by total price and flags redemptions, 1/1s and likely mislabeled listings. The other scores every lot on an auction page by its description and outlines the ones that probably hold cards. Location, radius, sizes and price caps are remembered in the browser.</p>
+<a class="more" href="https://michaelypp.github.io/Find-da-one/">Open Find da one</a>
+</div>
+</article>
 <div class="grid">
 <article class="card"><div class="body">
 <h3>Way to Draw</h3>
