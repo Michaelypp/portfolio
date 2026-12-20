@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Sites &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -393,10 +393,40 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #ui .wide{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);margin-bottom:20px}
 #ui .wide img{height:100%;object-fit:cover;object-position:top left}
 @media(max-width:960px){#ui .wide{grid-template-columns:1fr}}
+#ui .panel{background:#05090a;border-right:1px solid var(--line);padding:22px;display:flex;flex-direction:column;justify-content:center}
+#ui .panel pre{margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+#ui .panel pre b{color:var(--gold);font-weight:700}
+#ui .panel pre i{color:var(--cy);font-style:normal}
+#ui .panel .note{margin:14px 0 0;font-size:13px;color:var(--mute)}
 @media(max-width:960px){#ui .grid{grid-template-columns:1fr}}
 </style>
 <section id="ui" class="band"><div class="wrap">
-<div class="head"><div><p class="lab">Websites, extensions &amp; tools</p><h2>Things that work in the browser</h2><p>Hand-coded sites, a Chrome extension and bookmarklets: state, saving and input, not just layout.</p></div></div>
+<div class="head"><div><p class="lab">Plugins, websites &amp; tools</p><h2>Plugins, sites and tools I built</h2><p>A Hearthstone Deck Tracker plugin, a Chrome extension, websites and bookmarklets: state, saving and input, not just layout.</p></div></div>
+<article class="card wide">
+<div class="panel" role="img" aria-label="Example of the Tavern Tutor panel: a turn plan with Gold left after each step, and two cards scored with labelled parts that add up to the total">
+<pre><b>Turn 7 · Tavern 4 · 10 gold</b> · next turn 11
+Plan: Dragons
+Heads-up: 3 others build Dragon; its cards will be scarce
+
+<b>This turn (10 gold)</b>
+ 1. [Buy]  Dragon minion A (3 gold)    7 left
+ 2. [Roll] Refresh, look for key card Y
+
+<i>★ Dragon minion A  4★         Good  24</i>
+  Combo +10 · Type +9 · Stats +9
+  Contested -4                    = 24
+  Mech minion B  4★            Good  22
+  Stats +12 · Keywords +6 · Comp +4 = 22</pre>
+<p class="note">Example panel text from the project README; card names are placeholders.</p>
+</div>
+<div class="body">
+<h3>Tavern Tutor</h3>
+<p class="meta">Hearthstone Deck Tracker plugin · C#, .NET · Dec 2026</p>
+<p>An explainable pick advisor for Hearthstone Battlegrounds. Every recruit turn it plans the turn step by step, with the Gold left after each step, and scores every card in the tavern against the board you actually have. Each score is shown as labelled parts that add up to the total, so the player learns the reasoning instead of just obeying a number.</p>
+<p>It reads card text ("your Beasts", "Deathrattle:") instead of relying on a card list, so a new season works on day one, and all season data and weights live in one JSON file. It also suggests heroes and what to sell, tracks what each opponent is building, and reads only what the player can already see. The scoring engine has 83 unit tests that run on every push.</p>
+<a class="more" href="https://github.com/Michaelypp/TavernTutor">View on GitHub</a>
+</div>
+</article>
 <article class="card wide">
 <img src="img/fdo.jpg" width="1280" height="720" alt="Find da one: a red and black page titled 捡漏猎手 with tabs for card search, nearby secondhand, non-expert sellers and bookmarklets, and cards with price caps and eBay buttons">
 <div class="body">
