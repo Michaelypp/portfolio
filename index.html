@@ -135,6 +135,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 .bar span{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:8px}
 .bar i{display:block;height:30px;border-radius:6px;background:var(--line)}
 .bar i::after{content:"";display:block;height:100%;border-radius:6px;width:var(--w);background:var(--c)}
+.cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,.7vw,9px);height:184px;margin-bottom:14px}.cols div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px}.cols b{font:700 14px/1.1 "Alegreya Sans",sans-serif}.cols i{width:100%;border-radius:5px 5px 0 0;background:var(--cy)}.cols span{font:500 14px/1.1 "Alegreya Sans",sans-serif;color:var(--mute)}#lake .thumbs img{object-position:50% 0}
 .bars small{display:block;color:var(--mute);font-size:14px}
 .fix{display:grid;gap:10px;margin-top:18px}
 .fix div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
@@ -329,14 +330,14 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <div>
 <p class="lab">Browser game</p>
 <h2>Lake Believe</h2>
-<p>A photography roguelike on a lake where everything you look away from turns into something else. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
+<p>A first-person photography game on a lake where everything you can't see turns into something else. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
 </div>
 <div class="btns">
 <a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play in the browser</a>
 <a class="btn" href="https://github.com/Michaelypp/lake-believe">View the code</a>
 </div>
 </div>
-<figure style="margin:0"><div class="shot"><video id="lake-loop" muted loop playsinline preload="none" width="1600" height="900" poster="img/lb-loop.jpg" aria-label="Lake Believe: a red chair stands on the lake. The view turns away, turns back, and a blue whale jumps where the chair was"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-believe-loop.mp4" type="video/mp4"></video></div><figcaption>The one rule, in seven seconds. Look at a chair, look away, look back.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><video id="lake-loop" muted loop playsinline preload="none" width="1280" height="720" poster="img/lb-loop.jpg" aria-label="Lake Believe: the view walks around a ring of columns. Each time a column passes, whatever stands in the middle has turned into something else: a chair, a cat, a flamingo, a snowman"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-believe-loop.mp4" type="video/mp4"></video></div><figcaption>The one rule. Behind a column counts as out of sight.</figcaption></figure>
 <script>
 // the loop loads and plays only while it is on screen; a click pauses it
 {
@@ -348,43 +349,41 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </script>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
-<div><dt>A run</dt><dd>Seven one-minute days, with a darkroom shop in between</dd></div>
-<div><dt>Replay</dt><dd>38 things, 29 lenses, 5 cameras and one lake a day that everyone shares</dd></div>
+<div><dt>To play</dt><dd>Twelve places with three photographs each, and a seven-day score mode</dd></div>
+<div><dt>Every day</dt><dd>One photograph for everybody to take again, compared in percent</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
 <div class="two">
 <div>
-<h3>The view is your hand</h3>
-<p class="q">What you can't see, you can't keep.</p>
-<p>It plays like a card game. What is in the picture stays the way it is. What leaves the picture is discarded, and turning your head draws something new. The shutter plays the hand.</p>
-<p>Things that share a color or a kind link up, and every link raises the multiplier. So each photo pulls two ways: look around for something better, or hold still because what you have is good.</p>
-<p>Sunlight is both the clock and the money. Whatever is left when the target is met pays for new things and lenses, so a quick good photo can beat a slow great one.</p>
+<h3>A photo is the only way to keep something</h3>
+<p class="q">The lake only remembers your last photograph.</p>
+<p>Whatever leaves the picture changes: behind your back, behind a column, inside the fog. What is on your last photograph stays. It holds everything in the frame, wanted or not, so framing is the puzzle, and to let go of it you photograph something else.</p>
+<p>Walking adds near and far. From the right spot an elephant sits in a rowing boat, the moon rests on a roof and the sun lies in the palm of a hand.</p>
+<p>Any photo fits into a short link. It rebuilds the place for a friend, who gets to take the same picture and see how alike it is.</p>
 </div>
 <div>
-<h3>How a day works</h3>
+<h3>How a place works</h3>
 <ol class="steps">
-<li><span><b>Hold on, let go</b>Keep the good things at one side of the picture and swing the rest out of view.</span></li>
-<li><span><b>Make links</b>Same color or same kind. Every link adds one to the multiplier.</span></li>
-<li><span><b>Shoot before sunset</b>Four frames and sixty seconds to reach the day's target.</span></li>
-<li><span><b>Spend the light</b>Leftover sunlight prints new things into the lake and buys lenses that change the rules.</span></li>
+<li><span><b>Read the slip</b>Three photographs that this place wants, drawn as small sketches.</span></li>
+<li><span><b>Look away, look back</b>Things change until the right ones turn up.</span></li>
+<li><span><b>Hold on with a photo</b>What is on it waits while you change the rest.</span></li>
+<li><span><b>Stand in the right spot</b>A dotted line shows how far two things are from meeting. Take all three and a door opens behind you.</span></li>
 </ol>
 </div>
 </div>
 <div class="bal">
 <div class="bars">
-<p class="t">How often three simulated players finish the week, 200 weeks each</p>
-<div class="bar"><span><b>Beginner</b><b>18%</b></span><i style="--w:18%;--c:var(--mute)"></i></div>
-<div class="bar"><span><b>Average</b><b>44%</b></span><i style="--w:44%;--c:var(--cy)"></i></div>
-<div class="bar"><span><b>Expert</b><b>60%</b></span><i style="--w:60%;--c:var(--gold)"></i></div>
-<small>The bots look, hesitate, turn and shoot at human speed, and shop between days. Targets and prices were tuned against them.</small>
+<p class="t">Seconds a test player needs for each of the twelve places</p>
+<div class="cols" role="img" aria-label="Seconds for places 1 to 12: 4, 17, 13, 19, 7, 48, 21, 18, 12, 9, 13, 98"><div title="The shore"><b>4</b><i style="height:5px"></i><span>1</span></div><div title="It remembers"><b>17</b><i style="height:23px"></i><span>2</span></div><div title="Perspective"><b>13</b><i style="height:18px"></i><span>3</span></div><div title="Rabbits"><b>19</b><i style="height:26px"></i><span>4</span></div><div title="Catch the sun"><b>7</b><i style="height:9px"></i><span>5</span></div><div title="Columns"><b>48</b><i style="height:65px"></i><span>6</span></div><div title="Fog"><b>21</b><i style="height:28px"></i><span>7</span></div><div title="Whales"><b>18</b><i style="height:24px"></i><span>8</span></div><div title="Night"><b>12</b><i style="height:16px"></i><span>9</span></div><div title="Upside down"><b>9</b><i style="height:12px"></i><span>10</span></div><div title="Somebody else"><b>13</b><i style="height:18px"></i><span>11</span></div><div title="The middle of the lake"><b>98</b><i style="height:132px"></i><span>12</span></div></div>
+<small>Middle of 30 runs each. It turns and walks at human speed and only uses what it has seen, so people take several times as long. Its runs set how many photos earn a star, and a solver checks that all 36 can be taken on a wide screen and on a phone.</small>
 </div>
-<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lb-title.jpg" src="media/lake-believe-trailer.mp4" aria-label="Lake Believe trailer"></video></div><figcaption>Trailer, 35 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lb-title.jpg" src="media/lake-believe-trailer.mp4" aria-label="Lake Believe trailer"></video></div><figcaption>Trailer, 39 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
 </div>
 <div class="thumbs">
-<figure style="margin:0"><div class="shot"><img src="img/lb-score.jpg" width="1120" height="630" loading="lazy" alt="Five red things in one picture, each linked to the others, scored 140 times 66 for 9,240 points"></div><figcaption>Five reds in one frame. The links do the work: 140 points times 66.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-darkroom.jpg" width="1120" height="630" loading="lazy" alt="The darkroom shop: new things and lenses priced in sunlight, the week's weather and tomorrow's target"></div><figcaption>The darkroom, where tomorrow's target and the week's weather are always in view.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-upside.jpg" width="1120" height="630" loading="lazy" alt="A day with gravity upside down: a lamp, an elephant, a door and a cat hang from the water"></div><figcaption>Some days break the rules. On this one gravity got it wrong.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-someone.jpg" width="1120" height="630" loading="lazy" alt="Someone in a yellow raincoat stands on the lake and points a camera at you"></div><figcaption>Now and then somebody else is out there, taking a picture of you.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-boat.jpg" width="1200" height="750" loading="lazy" alt="A blue elephant far away and a red boat close by line up, so that the elephant seems to sit in the boat"></div><figcaption>Far is small and near is big. The yellow marks say this one would count.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-roof.jpg" width="1200" height="750" loading="lazy" alt="At night, a yellow moon seems to rest on the roof of a red house"></div><figcaption>Night. Ghosts vanish when you look straight at them; the moon stays put.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-same.jpg" width="1200" height="750" loading="lazy" alt="The photo of the day in the corner and the same view through the finder, 99 percent alike"></div><figcaption>The photo of the day. The number moves as you do, so the last steps are a game of hot and cold.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-someone.jpg" width="1200" height="750" loading="lazy" alt="Someone in a yellow raincoat stands on the lake and points a camera at you"></div><figcaption>Somebody else is out there too. What they look at doesn't change either.</figcaption></figure>
 </div>
 </div></section>
 
