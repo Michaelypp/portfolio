@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Pact mode, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Pact mode, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), the browser game Lake Believe, Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#lake">Lake Believe</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -313,6 +313,79 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure style="margin:0"><div class="shot"><img src="img/sn-shaft.jpg" width="1600" height="900" loading="lazy" alt="Looking up the central lift shaft from the dock floor"></div><figcaption>The lift shaft from L1. The shortcut is always in view, and so is the lamp.</figcaption></figure>
 </div>
 </article>
+</div></section>
+
+<style>
+#lake{background:#17131f;--felt:#221b31;--deep:#1f192c;--line:#3b3150}
+#lake .head .btns{margin:0}
+#lake video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#cfe0e6}
+#lake figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+#lake .facts{margin:28px 0 clamp(36px,4vw,52px)}
+#lake .thumbs{margin-top:clamp(32px,4vw,48px)}
+#lake .thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+</style>
+<section id="lake" class="band"><div class="wrap">
+<div class="head">
+<div>
+<p class="lab">Browser game</p>
+<h2>Lake Believe</h2>
+<p>A photography roguelike on a lake where everything you look away from turns into something else. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
+</div>
+<div class="btns">
+<a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play in the browser</a>
+<a class="btn" href="https://github.com/Michaelypp/lake-believe">View the code</a>
+</div>
+</div>
+<figure style="margin:0"><div class="shot"><video id="lake-loop" muted loop playsinline preload="none" width="1600" height="900" poster="img/lb-loop.jpg" aria-label="Lake Believe: a red chair stands on the lake. The view turns away, turns back, and a blue whale jumps where the chair was"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-believe-loop.mp4" type="video/mp4"></video></div><figcaption>The one rule, in seven seconds. Look at a chair, look away, look back.</figcaption></figure>
+<script>
+// the loop loads and plays only while it is on screen; a click pauses it
+{
+  const v = document.getElementById('lake-loop'); let held = false;
+  const play = () => v.play().catch(() => {});
+  new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!held) play(); }, { rootMargin: '150px' }).observe(v);
+  v.addEventListener('click', () => { held = !v.paused; if (held) v.pause(); else play(); });
+}
+</script>
+<dl class="facts">
+<div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
+<div><dt>A run</dt><dd>Seven one-minute days, with a darkroom shop in between</dd></div>
+<div><dt>Replay</dt><dd>38 things, 29 lenses, 5 cameras and one lake a day that everyone shares</dd></div>
+<div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
+</dl>
+<div class="two">
+<div>
+<h3>The view is your hand</h3>
+<p class="q">What you can't see, you can't keep.</p>
+<p>It plays like a card game. What is in the picture stays the way it is. What leaves the picture is discarded, and turning your head draws something new. The shutter plays the hand.</p>
+<p>Things that share a color or a kind link up, and every link raises the multiplier. So each photo pulls two ways: look around for something better, or hold still because what you have is good.</p>
+<p>Sunlight is both the clock and the money. Whatever is left when the target is met pays for new things and lenses, so a quick good photo can beat a slow great one.</p>
+</div>
+<div>
+<h3>How a day works</h3>
+<ol class="steps">
+<li><span><b>Hold on, let go</b>Keep the good things at one side of the picture and swing the rest out of view.</span></li>
+<li><span><b>Make links</b>Same color or same kind. Every link adds one to the multiplier.</span></li>
+<li><span><b>Shoot before sunset</b>Four frames and sixty seconds to reach the day's target.</span></li>
+<li><span><b>Spend the light</b>Leftover sunlight prints new things into the lake and buys lenses that change the rules.</span></li>
+</ol>
+</div>
+</div>
+<div class="bal">
+<div class="bars">
+<p class="t">How often three simulated players finish the week, 200 weeks each</p>
+<div class="bar"><span><b>Beginner</b><b>18%</b></span><i style="--w:18%;--c:var(--mute)"></i></div>
+<div class="bar"><span><b>Average</b><b>44%</b></span><i style="--w:44%;--c:var(--cy)"></i></div>
+<div class="bar"><span><b>Expert</b><b>60%</b></span><i style="--w:60%;--c:var(--gold)"></i></div>
+<small>The bots look, hesitate, turn and shoot at human speed, and shop between days. Targets and prices were tuned against them.</small>
+</div>
+<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lb-title.jpg" src="media/lake-believe-trailer.mp4" aria-label="Lake Believe trailer"></video></div><figcaption>Trailer, 35 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
+</div>
+<div class="thumbs">
+<figure style="margin:0"><div class="shot"><img src="img/lb-score.jpg" width="1120" height="630" loading="lazy" alt="Five red things in one picture, each linked to the others, scored 140 times 66 for 9,240 points"></div><figcaption>Five reds in one frame. The links do the work: 140 points times 66.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-darkroom.jpg" width="1120" height="630" loading="lazy" alt="The darkroom shop: new things and lenses priced in sunlight, the week's weather and tomorrow's target"></div><figcaption>The darkroom, where tomorrow's target and the week's weather are always in view.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-upside.jpg" width="1120" height="630" loading="lazy" alt="A day with gravity upside down: a lamp, an elephant, a door and a cat hang from the water"></div><figcaption>Some days break the rules. On this one gravity got it wrong.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lb-someone.jpg" width="1120" height="630" loading="lazy" alt="Someone in a yellow raincoat stands on the lake and points a camera at you"></div><figcaption>Now and then somebody else is out there, taking a picture of you.</figcaption></figure>
+</div>
 </div></section>
 
 <style>
