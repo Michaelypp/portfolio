@@ -324,6 +324,13 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #lake .facts{margin:28px 0 clamp(36px,4vw,52px)}
 #lake .thumbs{margin-top:clamp(32px,4vw,48px)}
 #lake .thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#lake .thumbs{grid-template-columns:repeat(6,minmax(0,1fr))}
+#lake .thumbs figure{grid-column:span 2}
+#lake .thumbs figure:nth-child(-n+2){grid-column:span 3}
+#lake .chat{max-width:340px;margin:0 auto}
+#lake .chat img{width:100%;height:auto;display:block}
+#lake .chatrow figcaption{text-align:center}
+@media(max-width:820px){#lake .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}#lake .thumbs figure,#lake .thumbs figure:nth-child(2){grid-column:span 1}#lake .thumbs figure:first-child{grid-column:span 2}}
 #lake .said{margin:0;display:grid;gap:10px}
 #lake .said div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 #lake .said dt{font:700 17px/1.35 "Alegreya Sans",sans-serif;color:var(--gold)}
@@ -353,7 +360,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </script>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
-<div><dt>To find</dt><dd>29 photographs and 14 things lost in the mud</dd></div>
+<div><dt>To find</dt><dd>33 photographs and 14 things lost in the mud</dd></div>
 <div><dt>The day</dt><dd>Six in the morning to ten at night, wound forward and back by hand</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
@@ -368,12 +375,21 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <div>
 <h3>What playtesters said, and what changed</h3>
 <dl class="said">
-<div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. One of the 29 still needs two things to line up.</dd></div>
+<div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. One of the 33 still needs two things to line up.</dd></div>
+<div><dt>It's boring, nothing in it is new</dt><dd>What came along used to stand there like a cut-out. Now a photograph has a few seconds of life left in it: the goose goes for the bridegroom, and the fishmonger of 1962 is asked if he takes cards.</dd></div>
 <div><dt>It's small, and it's empty</dt><dd>Fields, a river and a pagoda went around the village, and today's visitors into it: dancers, a tour group, a wedding, a dog that sniffs out what was lost.</dd></div>
 <div><dt>I can't tell why it doesn't count</dt><dd>The lights under a clue fill up as the picture gets closer, and the print says what is wrong with it, such as "Right one, wrong time".</dd></div>
-<div><dt>Some are too obvious</dt><dd>Five new clues leave more to work out. One wants only the elephant in the water.</dd></div>
+<div><dt>Some are too obvious</dt><dd>Newer clues take two steps. In one of them, what you do today changes that day.</dd></div>
 </dl>
 </div>
+</div>
+<div class="bal chatrow">
+<div>
+<h3>The town photographs you back</h3>
+<p>Whatever you bring into today gets posted in the town's group chat, in a picture taken from where a bystander could be standing. The game tries a hundred places and keeps the one with a clear view of both you and the elephant.</p>
+<p>Each thing is posted once, so the chat is also a list of what you haven't tried yet. And under the very first picture somebody asks the question the whole story is about.</p>
+</div>
+<figure style="margin:0"><div class="shot chat"><img src="img/lr-chat.jpg" width="760" height="1416" loading="lazy" alt="A group chat. In the picture somebody in a yellow raincoat photographs an elephant that blows water at a rainbow. Whose elephant is this? How much are the tickets? No free-range elephants in this town. Grandma: It won't stay long, it's shy. Who's the one in yellow? Grandma: Mine."></div><figcaption>"Who's the one in yellow?" Grandma answers first.</figcaption></figure>
 </div>
 <div class="bal">
 <div>
@@ -385,7 +401,8 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </div>
 <div class="thumbs">
 <figure style="margin:0"><div class="shot"><img src="img/lr-pagoda.jpg" width="1200" height="675" loading="lazy" alt="The village seen from the pagoda. The left half is a pale lake with ruins in it, the right half the same view at sunset sixty years ago, with roofs, trees and smoke from the chimneys"></div><figcaption>From the pagoda: today on the left, that evening on the right.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lr-elephant.jpg" width="1200" height="675" loading="lazy" alt="A blue elephant and its keeper stand in ankle-deep water on a ruined street. A young man with a phone on a stick is streaming it"></div><figcaption>The streamer asked for something big.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-window.jpg" width="1200" height="675" loading="lazy" alt="In the viewfinder, a glass case beside a red door in 1962. In it hangs a black and white portrait of the player, with the raincoat tinted yellow by hand"></div><figcaption>Nobody could say who it was. You had it taken an hour ago.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-elephant.jpg" width="1200" height="675" loading="lazy" alt="A blue elephant stands in ankle-deep water on a ruined street and blows a fountain into the air, with a rainbow behind it. Its keeper says: He says the water's fine"></div><figcaption>A photograph has a few seconds left in it.</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="img/lr-wait.jpg" width="1200" height="675" loading="lazy" alt="An old woman on a folding stool smiles at a young man who holds a bunch of flowers"></div><figcaption>He is still twenty. She waited for him until the show began.</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="img/lr-together.jpg" width="1200" height="675" loading="lazy" alt="A girl in a red dress and a boy stand on a bench; next to them the player in a yellow raincoat makes a V sign, and a dog sits in front"></div><figcaption>With the self-timer you can stand next to Grandma. She is eight.</figcaption></figure>
 </div>
