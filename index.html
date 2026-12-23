@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Pact mode, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), the browser game Lake Believe, Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Pact mode, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), the browser game What the Lake Remembers, Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#lake">Lake Believe</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#lake">What the Lake Remembers</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -324,20 +324,24 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #lake .facts{margin:28px 0 clamp(36px,4vw,52px)}
 #lake .thumbs{margin-top:clamp(32px,4vw,48px)}
 #lake .thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#lake .said{margin:0;display:grid;gap:10px}
+#lake .said div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+#lake .said dt{font:700 17px/1.35 "Alegreya Sans",sans-serif;color:var(--gold)}
+#lake .said dd{margin:4px 0 0}
 </style>
 <section id="lake" class="band"><div class="wrap">
 <div class="head">
 <div>
 <p class="lab">Browser game</p>
-<h2>Lake Believe</h2>
-<p>A first-person photography game on a lake where everything you can't see turns into something else. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
+<h2>What the Lake Remembers</h2>
+<p>A first-person photography game in a village that has been under a lake for sixty years. The viewfinder shows the day the circus came, and whatever is on your photograph comes along into today. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
 </div>
 <div class="btns">
 <a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play in the browser</a>
 <a class="btn" href="https://github.com/Michaelypp/lake-believe">View the code</a>
 </div>
 </div>
-<figure style="margin:0"><div class="shot"><video id="lake-loop" muted loop playsinline preload="none" width="1280" height="720" poster="img/lb-loop.jpg" aria-label="Lake Believe: the view walks around a ring of columns. Each time a column passes, whatever stands in the middle has turned into something else: a chair, a cat, a flamingo, a snowman"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-believe-loop.mp4" type="video/mp4"></video></div><figcaption>The one rule. Behind a column counts as out of sight.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><video id="lake-loop" muted loop playsinline preload="none" width="1280" height="720" poster="img/lr-loop.jpg" aria-label="A camera held up in a grey, flooded village square. Inside the viewfinder the same square goes from morning to night, full of people. Then a photograph is taken of an elephant on a street, and the elephant stands on that street today"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-remembers-loop.mp4" type="video/mp4"></video></div><figcaption>Turn the film to find the hour. Press the shutter, and the elephant stands on today's street.</figcaption></figure>
 <script>
 // the loop loads and plays only while it is on screen; a click pauses it
 {
@@ -349,41 +353,41 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </script>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
-<div><dt>To play</dt><dd>Twelve places with three photographs each, and a seven-day score mode</dd></div>
-<div><dt>Every day</dt><dd>One photograph for everybody to take again, compared in percent</dd></div>
+<div><dt>To find</dt><dd>28 photographs and 14 things lost in the mud</dd></div>
+<div><dt>The day</dt><dd>Six in the morning to ten at night, wound forward and back by hand</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
 <div class="two">
 <div>
-<h3>A photo is the only way to keep something</h3>
-<p class="q">The lake only remembers your last photograph.</p>
-<p>Whatever leaves the picture changes: behind your back, behind a column, inside the fog. What is on your last photograph stays. It holds everything in the frame, wanted or not, so framing is the puzzle, and to let go of it you photograph something else.</p>
-<p>Walking adds near and far. From the right spot an elephant sits in a rowing boat, the moon rests on a roof and the sun lies in the palm of a hand.</p>
-<p>Any photo fits into a short link. It rebuilds the place for a friend, who gets to take the same picture and see how alike it is.</p>
+<h3>A photograph you can stand on</h3>
+<p class="q">The bridge is out. It wasn't, that day.</p>
+<p>Thirty people, a circus elephant and a very angry goose go about one day in the village. You see them only through the viewfinder, in the exact spot where you stand.</p>
+<p>What fits into the picture comes along, as solid as it was, until you take the next one. A handcart gets you over the rubble, a ladder up to a balcony, the elephant's back over a locked gate. Some photographs are for other people: a woman has waited at the well for sixty years to see who was late.</p>
+<p>Grandma gives the clues over the phone, and never the whole of one: "When she walked the rope, just one person in the village didn't look up."</p>
 </div>
 <div>
-<h3>How a place works</h3>
-<ol class="steps">
-<li><span><b>Read the slip</b>Three photographs that this place wants, drawn as small sketches.</span></li>
-<li><span><b>Look away, look back</b>Things change until the right ones turn up.</span></li>
-<li><span><b>Hold on with a photo</b>What is on it waits while you change the rest.</span></li>
-<li><span><b>Stand in the right spot</b>A dotted line shows how far two things are from meeting. Take all three and a door opens behind you.</span></li>
-</ol>
+<h3>What playtesters said, and what changed</h3>
+<dl class="said">
+<div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. One of the 28 still needs two things to line up.</dd></div>
+<div><dt>It's small, and it's empty</dt><dd>Fields, a river and a pagoda went around the village, and today's visitors into it: dancers, a tour group, a wedding, a dog that sniffs out what was lost.</dd></div>
+<div><dt>I can't tell why it doesn't count</dt><dd>The lights under a clue fill up as the picture gets closer, and the print says what is wrong with it, such as "Right one, wrong time".</dd></div>
+<div><dt>Some are too obvious</dt><dd>Five new clues leave more to work out. One wants only the elephant in the water.</dd></div>
+</dl>
 </div>
 </div>
 <div class="bal">
-<div class="bars">
-<p class="t">Seconds a test player needs for each of the twelve places</p>
-<div class="cols" role="img" aria-label="Seconds for places 1 to 12: 4, 16, 13, 19, 7, 47, 21, 15, 12, 8, 13, 66"><div title="The shore"><b>4</b><i style="height:8px"></i><span>1</span></div><div title="It remembers"><b>16</b><i style="height:32px"></i><span>2</span></div><div title="Perspective"><b>13</b><i style="height:26px"></i><span>3</span></div><div title="Rabbits"><b>19</b><i style="height:38px"></i><span>4</span></div><div title="Catch the sun"><b>7</b><i style="height:14px"></i><span>5</span></div><div title="Columns"><b>47</b><i style="height:94px"></i><span>6</span></div><div title="Fog"><b>21</b><i style="height:42px"></i><span>7</span></div><div title="Whales"><b>15</b><i style="height:30px"></i><span>8</span></div><div title="Night"><b>12</b><i style="height:24px"></i><span>9</span></div><div title="Upside down"><b>8</b><i style="height:16px"></i><span>10</span></div><div title="Somebody else"><b>13</b><i style="height:26px"></i><span>11</span></div><div title="The middle of the lake"><b>66</b><i style="height:132px"></i><span>12</span></div></div>
-<small>Middle of 30 runs each. It turns and walks at human speed and only uses what it has seen, so people take several times as long. Its runs set how many photos earn a star, and a solver checks that all 36 can be taken on a wide screen and on a phone.</small>
+<div>
+<h3>Checked by walking</h3>
+<p>A solver goes everywhere that feet can get, about 37,000 places in the village alone, and tries the camera from there. If a clue has no answer, or can't be solved from where Grandma's hint sends you, the test fails.</p>
+<p>A test player then walks the game from the first minute and takes the pictures one after another, by the same rules as everybody else.</p>
 </div>
-<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lb-title.jpg" src="media/lake-believe-trailer.mp4" aria-label="Lake Believe trailer"></video></div><figcaption>Trailer, 39 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lr-title.jpg" src="media/lake-remembers-trailer.mp4" aria-label="What the Lake Remembers, trailer"></video></div><figcaption>Trailer, 58 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
 </div>
 <div class="thumbs">
-<figure style="margin:0"><div class="shot"><img src="img/lb-boat.jpg" width="1200" height="750" loading="lazy" alt="A blue elephant far away and a red boat close by line up, so that the elephant seems to sit in the boat"></div><figcaption>Far is small and near is big. The yellow marks say this one would count.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-roof.jpg" width="1200" height="750" loading="lazy" alt="At night, a yellow moon seems to rest on the roof of a red house"></div><figcaption>Night. Ghosts vanish when you look straight at them; the moon stays put.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-same.jpg" width="1200" height="750" loading="lazy" alt="The photo of the day in the corner and the same view through the finder, 99 percent alike"></div><figcaption>The photo of the day. The number moves as you do, so the last steps are a game of hot and cold.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/lb-someone.jpg" width="1200" height="750" loading="lazy" alt="Someone in a yellow raincoat stands on the lake and points a camera at you"></div><figcaption>Somebody else is out there too. What they look at doesn't change either.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-pagoda.jpg" width="1200" height="675" loading="lazy" alt="The village seen from the pagoda. The left half is a pale lake with ruins in it, the right half the same view at sunset sixty years ago, with roofs, trees and smoke from the chimneys"></div><figcaption>From the pagoda: today on the left, that evening on the right.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-elephant.jpg" width="1200" height="675" loading="lazy" alt="A blue elephant and its keeper stand in ankle-deep water on a ruined street. A young man with a phone on a stick is streaming it"></div><figcaption>The streamer asked for something big.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-wait.jpg" width="1200" height="675" loading="lazy" alt="An old woman on a folding stool smiles at a young man who holds a bunch of flowers"></div><figcaption>He is still twenty. She waited for him until the show began.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-together.jpg" width="1200" height="675" loading="lazy" alt="A girl in a red dress and a boy stand on a bench; next to them the player in a yellow raincoat makes a V sign, and a dog sits in front"></div><figcaption>With the self-timer you can stand next to Grandma. She is eight.</figcaption></figure>
 </div>
 </div></section>
 
