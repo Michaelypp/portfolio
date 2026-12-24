@@ -145,10 +145,21 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #lake .chat img{width:100%;height:auto;display:block}
 #lake .chatrow figcaption{text-align:center}
 @media(max-width:820px){#lake .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}#lake .thumbs figure,#lake .thumbs figure:nth-child(2){grid-column:span 1}#lake .thumbs figure:first-child{grid-column:span 2}}
-#lake .said{margin:0;display:grid;gap:10px}
+#lake .stand{row-gap:18px}
+#lake .stand h3{grid-column:1/-1;margin:0}
+#lake .stand p:last-child{margin-bottom:0}
+#lake .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,36px)}
+#lake .three figure,#lake .ba figure{margin:0}
+#lake .three img,#lake .ba img{width:100%;height:auto}
+#lake .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(40px,5vw,64px)}
+#lake .board h3{grid-column:1/-1;font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+#lake .ba{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;padding-left:4px}
+#lake .said{display:contents}
 #lake .said div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 #lake .said dt{font:700 17px/1.35 "Alegreya Sans",sans-serif;color:var(--gold)}
 #lake .said dd{margin:4px 0 0}
+@media(max-width:1000px){#lake .board{grid-template-columns:repeat(2,minmax(0,1fr))}#lake .said .long,#lake .ba{grid-column:1/-1}#lake .ba{padding:4px 0 0}}
+@media(max-width:620px){#lake .board,#lake .ba,#lake .three{grid-template-columns:minmax(0,1fr)}#lake .three{gap:20px}}
 </style>
 <section id="lake" class="band"><div class="wrap">
 <div class="head">
@@ -180,23 +191,36 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <div><dt>The day</dt><dd>Six in the morning to ten at night, wound forward and back by hand</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
-<div class="two">
-<div>
+<div class="two stand">
 <h3>A photograph you can stand on</h3>
+<div>
 <p class="q">The bridge is out. It wasn't, that day.</p>
 <p>Fifty people, a circus elephant and a very angry goose go about one day in the village. You see them only through the viewfinder, in the exact spot where you stand.</p>
+</div>
+<div>
 <p>What fits into the picture comes along, as solid as it was, until you take the next one. A handcart gets you over the rubble, a ladder up to a balcony, the elephant's back over a locked gate. Some photographs are for other people: a woman has waited at the well for sixty years to see who was late.</p>
 <p>Grandma gives the clues over the phone, and never the whole of one: "When she walked the rope, just one person in the village didn't look up."</p>
 </div>
-<div>
+</div>
+<div class="three">
+<figure><div class="shot"><img src="img/lr-today.jpg" width="960" height="640" loading="lazy" alt="A flooded village under a pale violet sky. Two ends of a stone bridge stand in the water, the middle is gone"></div><figcaption>Today the bridge stops halfway.</figcaption></figure>
+<figure><div class="shot"><img src="img/lr-then.jpg" width="960" height="640" loading="lazy" alt="The same place in 1962, blue sky, bunting, boats on the canal. The bridge is whole, and a man with a ladder and a lamp walks across it"></div><figcaption>In the viewfinder the lamplighter walks across it.</figcaption></figure>
+<figure><div class="shot"><img src="img/lr-across.jpg" width="960" height="640" loading="lazy" alt="The flooded village again. The middle of the bridge is back, and the player in a yellow raincoat stands on top of it and makes a V sign"></div><figcaption>Photograph it, and you can walk across as well.</figcaption></figure>
+</div>
+<div class="board">
 <h3>What playtesters said, and what changed</h3>
 <dl class="said">
 <div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. Two of the 43 still need things to line up.</dd></div>
 <div><dt>It's boring, nothing in it is new</dt><dd>What came along used to stand there like a cut-out. Now a photograph has a few seconds of life left in it: the goose goes for the bridegroom, and the fishmonger of 1962 is asked if he takes cards.</dd></div>
-<div><dt>It's small, and it's empty</dt><dd>Fields and a pagoda went around the village, and today's visitors into it. Then a script looked round from 591 places and counted what there was to see. The barest were behind the red doors and behind the houses, so that is where the mahjong table and the dyer's yard are now.</dd></div>
+<div class="long"><dt>It's small, and it's empty</dt><dd>Fields and a pagoda went around the village, and today's visitors into it. Then a script looked round from 591 places and counted what there was to see. The barest were behind the red doors and behind the houses, so that is where the mahjong table and the dyer's yard are now.</dd></div>
 <div><dt>I can't tell why it doesn't count</dt><dd>The lights under a clue fill up as the picture gets closer, and the print says what is wrong with it, such as "Right one, wrong time".</dd></div>
 <div><dt>Some are too obvious</dt><dd>Newer clues take two steps. In three of them, what you do today changes that day: hand a girl a pear, and there is a sixty-year-old tree.</dd></div>
+<div><dt>The dog sounds like a horror game</dt><dd>A synthetic bark in an empty, echoing street does. Now everything alive says a short, dry <i>zzt</i>, the elephant too, and a test fails if anything growls.</dd></div>
+<div><dt>With this many people it's chaos</dt><dd>One of them talks at a time now, only what counts for the clue has a frame round it, and a pin stands over the place it leads to. After 45 seconds in the right spot, Grandma remembers a bit more without being asked.</dd></div>
 </dl>
+<div class="ba">
+<figure><div class="shot"><img src="img/lr-before.jpg" width="960" height="540" loading="lazy" alt="The village square with dancers and tourists. Four speech bubbles overlap, one of them still empty, Grandma talks underneath, a key hint sits below that, and a woman with a teapot fills the middle of the screen"></div><figcaption>Before: six seconds after a photograph, five people talk at once.</figcaption></figure>
+<figure><div class="shot"><img src="img/lr-after.jpg" width="960" height="540" loading="lazy" alt="The same square at the same moment. Only Grandma talks. The woman with the teapot stands under the tree, and a yellow pin marks somebody with a question"></div><figcaption>After: only Grandma, and you can see the square.</figcaption></figure>
 </div>
 </div>
 <div class="bal chatrow">
