@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Pact mode, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), the browser game What the Lake Remembers, Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), the browser game What the Lake Remembers, Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -64,8 +64,8 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </div>
 </div>
 <figure style="margin:0">
-<div class="shot"><img src="img/rwg-hero.jpg" width="1920" height="1080" alt="Roll with Ghost after a reveal: the ghost behind its lifted cup, the two rival gamblers shown as porcelain spirits, each total above its dice and a gold ring under the winning 26"></div>
-<figcaption>Roll with Ghost at the reveal. Both rivals have played their psychic cards and turned into porcelain spirits.</figcaption>
+<div class="shot"><img src="img/rwg-lastcall.jpg" width="1600" height="900" alt="Roll with Ghost, Last Call, in first person at a round table: a porcelain dove and a porcelain emperor on either side, the ghost floating above the middle, a candle at each end. Both rivals say I'll share. Your dice total 18 toward a team target of 32, with Share and Steal buttons"></div>
+<figcaption>Last Call, the newest mode. Both rivals say they'll share: give the table your 18, or steal and take a key.</figcaption>
 </figure>
 </div></header>
 
@@ -85,14 +85,14 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <div>
 <p class="lab">Featured case study</p>
 <h2>Roll with Ghost</h2>
-<p>A hidden-information dice game about cheating your friends just enough to beat the house. I designed and illustrated it as a tabletop game in 2023, then rebuilt it as a 3D game in Unity 6.</p>
+<p>A hidden-information dice game about cheating your friends just enough to beat the house. I designed and illustrated it as a tabletop game in 2023, then rebuilt it as a 3D game in Unity 6 with four ways to play.</p>
 </div>
 <a class="btn main" href="https://michaelypp.github.io/Roll-with-ghost/">Play in the browser</a>
 </div>
 <dl class="facts" style="margin-top:0">
 <div><dt>My role</dt><dd>Solo: rules, card art, spirit miniatures, Unity build, music and sound</dd></div>
 <div><dt>Timeline</dt><dd>Tabletop 2023 · digital version Dec 2026</dd></div>
-<div><dt>Modes</dt><dd>Classic and the Pact, against three AI opponents</dd></div>
+<div><dt>Modes</dt><dd>Last Call, the Pact, Quick duel and Classic, against AI rivals</dd></div>
 <div><dt>Tools</dt><dd>Unity 6, C#, URP, WebGL</dd></div>
 </dl>
 
@@ -174,21 +174,42 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
 @media(max-width:820px){.pact{grid-template-columns:1fr}}
 </style>
+<style>
+.stackfig{display:grid;gap:16px}
+</style>
 <div class="pact">
 <div>
-<p class="lab">A second mode</p>
+<p class="lab">The newest mode</p>
+<h3>Last Call: three rounds, one door</h3>
+<p>Last Call puts you in the chair, across from two rivals. Two candles, three rounds, and the ghost wants 32 points from the table every round. Share adds your dice to the table. Steal keeps them back, and if the other two still cover 32 you take a key. If the table falls short, a candle goes out, and two thieves always fall short.</p>
+<p>Knock to promise you'll share, and lie anyway, or point at a rival to put them on the spot: about half the time they back down and promise to share. The rivals bluff too, and get greedier once anyone holds a key. Survive three rounds and everyone gets out, unless someone holding two keys decides to leave alone.</p>
+</div>
+<div class="stackfig">
+<figure style="margin:0"><div class="shot"><img src="img/rwg-payback.jpg" width="1600" height="900" loading="lazy" alt="Round three of three: both rivals' cards say Stole, one candle is out, and the panel reads One life left, 24 of 32, Vera and Dmitri held back. No key"></div><figcaption>Two keys make you a target: both rivals called the key holder out, both stole, and a candle went out.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/rwg-door.jpg" width="1600" height="900" loading="lazy" alt="End of Last Call: The door is yours. You have two keys. Who gets out? Buttons Take everyone and Leave alone"></div><figcaption>Two keys at the end: take everyone, or leave alone.</figcaption></figure>
+</div>
+</div>
+
+<div class="pact">
+<div>
+<p class="lab">Six rounds, three candles</p>
 <h3>The Pact: promise out loud, choose in secret</h3>
-<p>The classic game asks you to cheat just enough. The Pact turns that into a promise. The three gamblers share three flames for six rounds. After each round's turns, everyone says out loud whether they'll share or take the pot, then chooses in secret. A lone thief earns a key and skims one coin; two thieves, or a ghost win, put out a flame. When the last flame goes out, the ghost takes everyone.</p>
-<p>At dawn the table escapes together, unless the sole gold leader holds two keys. Then they choose: open the door for everyone, or leave alone.</p>
+<p>The classic game asks you to cheat just enough. The Pact turns that into a promise. The three gamblers share three candles for six rounds. After each round's turns, everyone says out loud whether they'll share or take the pot, then chooses in secret, and the three cards flip together. A lone thief takes a coin from the winner, or keeps the whole pot, and earns a key unless someone was watching. Two thieves, or a ghost win, put out a candle, and when the last one goes out the ghost takes everyone.</p>
+<p>At dawn, a gambler with two keys and more gold than both rivals chooses: open the door for everyone, or leave alone. Optional plays deepen it: one Watch per game to catch a thief and take their key, a lantern the table can raise to win back a candle, and a hidden die you can offer a rival, a 6 to help or a 1 to sink them.</p>
 <div class="bars ends">
 <p class="t">How the Pact ends, 1,000 simulated games per strategy</p>
-<div class="row"><span><b>Always share</b><b>77% together</b></span><div class="seg" role="img" aria-label="77% everyone escapes, 20% a rival escapes alone, 3% the ghost wins"><i style="width:77%;background:var(--cy)"></i><i style="width:20%;background:var(--mute)"></i><i style="width:3%;background:var(--red)"></i></div></div>
-<div class="row"><span><b>Steal when it looks safe</b><b>16% you alone</b></span><div class="seg" role="img" aria-label="65% everyone escapes, 16% you escape alone, 12% a rival escapes alone, 7% the ghost wins"><i style="width:65%;background:var(--cy)"></i><i style="width:16%;background:var(--gold)"></i><i style="width:12%;background:var(--mute)"></i><i style="width:7%;background:var(--red)"></i></div></div>
-<div class="row"><span><b>Always steal</b><b>33% you alone · 30% ghost</b></span><div class="seg" role="img" aria-label="37% everyone escapes, 33% you escape alone, 30% the ghost wins"><i style="width:37%;background:var(--cy)"></i><i style="width:33%;background:var(--gold)"></i><i style="width:30%;background:var(--red)"></i></div></div>
+<div class="row"><span><b>Always share</b><b>74% together</b></span><div class="seg" role="img" aria-label="74% everyone escapes, 23% a rival escapes alone, 3% the ghost wins"><i style="width:73.9%;background:var(--cy)"></i><i style="width:23.3%;background:var(--mute)"></i><i style="width:2.8%;background:var(--red)"></i></div></div>
+<div class="row"><span><b>Steal when it looks safe</b><b>15% you alone</b></span><div class="seg" role="img" aria-label="65% everyone escapes, 15% you escape alone, 14% a rival escapes alone, 6% the ghost wins"><i style="width:65.4%;background:var(--cy)"></i><i style="width:14.7%;background:var(--gold)"></i><i style="width:14.2%;background:var(--mute)"></i><i style="width:5.7%;background:var(--red)"></i></div></div>
+<div class="row"><span><b>Same, and watch the key holder</b><b>70% together</b></span><div class="seg" role="img" aria-label="70% everyone escapes, 12% you escape alone, 14% a rival escapes alone, 5% the ghost wins"><i style="width:70%;background:var(--cy)"></i><i style="width:11.7%;background:var(--gold)"></i><i style="width:13.6%;background:var(--mute)"></i><i style="width:4.7%;background:var(--red)"></i></div></div>
+<div class="row"><span><b>Always steal</b><b>33% you alone · 30% ghost</b></span><div class="seg" role="img" aria-label="38% everyone escapes, 33% you escape alone, 30% the ghost wins"><i style="width:37.6%;background:var(--cy)"></i><i style="width:32.9%;background:var(--gold)"></i><i style="width:29.5%;background:var(--red)"></i></div></div>
 <ul class="key"><li><i style="background:var(--cy)"></i>Everyone escapes</li><li><i style="background:var(--gold)"></i>You escape alone</li><li><i style="background:var(--mute)"></i>A rival escapes alone</li><li><i style="background:var(--red)"></i>The ghost wins</li></ul>
+<small style="margin-top:10px">A Watch on a rival who already holds a key or broke a promise catches the thief about one time in four.</small>
 </div>
 </div>
-<figure style="margin:0"><div class="shot"><img src="img/rwg-pact.jpg" width="1080" height="607" loading="lazy" alt="Promises revealed panel: Vera said she wanted the pot and stole, Dmitri promised to share and shared, the player promised to share and stole"></div><figcaption>Promises revealed: two thieves collided and a flame went out. The player promised to share and stole, so the whole table sees the bluff.</figcaption></figure>
+<div class="stackfig">
+<figure style="margin:0"><div class="shot"><img src="img/rwg-trust-panel.jpg" width="1004" height="578" loading="lazy" alt="Panel: Your roll won, 1 gold. Do you trust them? Vera: I'll share. Dmitri: I'll share. Buttons: Share, play it safe; Steal, steal alone for a key. Two or more thieves cost everyone a life"></div><figcaption>The question every round asks.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/rwg-reveal-panel.jpg" width="1048" height="622" loading="lazy" alt="Three cards flipped: You stole, Vera shared, Dmitri shared. You got a key and kept the pot. Vera says: One more key and you could ditch us"></div><figcaption>The cards flip together. Vera has noticed.</figcaption></figure>
+</div>
 </div>
 
 <style>
@@ -210,8 +231,9 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <p>At a real table you hear a hand touch a cup while your eyes are closed. On a screen the player sees everything unless the interface hides it, so most of the work was deciding what to show and when.</p>
 <div class="uig">
 <div class="pair">
-<figure style="margin:0"><div class="shot"><img src="img/rwg-turn.jpg" width="1600" height="900" loading="lazy" alt="A secret reroll: the player's five dice glow pink in the dice rack, the ghost's lifted cup shows its dice, touched cups are tagged and the bar says to click one die"></div><figcaption>A secret reroll. Your dice glow in the rack, the ghost's cup shows what you saw, and the bar says exactly what to click.</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="img/rwg-opening.jpg" width="1600" height="900" loading="lazy" alt="Opening screen: the player's spirit for the night, a porcelain Playboy miniature, beside a three-step How to play guide"></div><figcaption>The opening: your spirit for the night, and the rules in three steps.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/rwg-turn.jpg" width="1600" height="900" loading="lazy" alt="A secret reroll in Classic: the player's five dice glow pink in the dice rack, the ghost's lifted cup shows its dice, and the bar says to click one of your dice to change"></div><figcaption>A secret reroll. Your dice glow in the rack, the ghost's cup shows what you saw, and the bar says exactly what to click.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/rwg-title.jpg" width="1600" height="900" loading="lazy" alt="Title screen: Roll with Ghost, Escape together. Or leave them behind. Buttons for Play the Pact, Last Call, Quick duel, Classic and How to play, your spirit for the night, and the ghost above a dice cup"></div><figcaption>The opening: four ways to play, and your spirit for the night.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/rwg-duel.jpg" width="1600" height="900" loading="lazy" alt="Quick duel: the ghost winks and says I'll roll 18 or more. Buttons Trust him and Call bluff. Three empty stars each for You and Ghost"></div><figcaption>Quick duel: "I'll roll 18 or more." Trust him, or call his bluff.</figcaption></figure>
 </div>
 <ul>
 <li><b>Eyes-closed clues.</b> While your eyes are closed, the log tells you what you heard, such as hands at Vera's cup, and touched cups are tagged.</li>
@@ -221,6 +243,8 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <li><b>One obvious next step.</b> One gold button at a time, Space presses it, Esc skips. A speed toggle and autoplay keep long rounds moving.</li>
 <li><b>Tested every card from the player's seat.</b> Cards that can't work yet are no longer wasted, tips wait their turn, and the Guardian card now clearly blocks changes but not looks.</li>
 <li><b>An ending that explains itself.</b> The final screen ranks the table, with each gambler's spirit, rounds won and gold.</li>
+<li><b>A first hand that teaches.</b> The Pact opens with a guided round: swap your 1 for the ghost's 6 to turn a 16 to 20 loss into a 21 to 15 win, then decide whether to trust two promises.</li>
+<li><b>Quick duel.</b> The game boiled down to reading the ghost. He predicts whether five dice will total 18 or more, you trust him or call his bluff, and first to three stars wins.</li>
 </ul>
 </div>
 <div class="duo">
@@ -545,7 +569,7 @@ Heads-up: 3 others build Dragon; its cards will be scarce
 <h3>Tavern Tutor</h3>
 <p class="meta">Hearthstone Deck Tracker plugin · C#, .NET · Dec 2026</p>
 <p>An explainable pick advisor for Hearthstone Battlegrounds. Every recruit turn it plans the turn step by step, with the Gold left after each step, and scores every card in the tavern against the board you actually have. Each score is shown as labelled parts that add up to the total, so the player learns the reasoning instead of just obeying a number.</p>
-<p>It reads card text ("your Beasts", "Deathrattle:") instead of relying on a card list, so a new season works on day one, and all season data and weights live in one JSON file. It also suggests heroes and what to sell, tracks what each opponent is building, and reads only what the player can already see. The scoring engine has 83 unit tests that run on every push.</p>
+<p>It reads card text ("your Beasts", "Deathrattle:") instead of relying on a card list, so a new season works on day one, and all season data and weights live in one JSON file. It also suggests heroes, what to sell and when to reorder the board, tracks what each opponent is building, and reads only what the player can already see. The scoring engine has 100 unit tests that run on every push.</p>
 <a class="more" href="https://github.com/Michaelypp/TavernTutor">View on GitHub</a>
 </div>
 </article>
