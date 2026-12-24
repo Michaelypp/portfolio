@@ -352,15 +352,17 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <script>
 // the loop loads and plays only while it is on screen; a click pauses it
 {
-  const v = document.getElementById('lake-loop'); let held = false;
-  const play = () => v.play().catch(() => {});
-  new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!held) play(); }, { rootMargin: '150px' }).observe(v);
-  v.addEventListener('click', () => { held = !v.paused; if (held) v.pause(); else play(); });
+  const watch = (v) => {
+    let held = false; const play = () => v.play().catch(() => {});
+    new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!held) play(); }, { rootMargin: '150px' }).observe(v);
+    v.addEventListener('click', () => { held = !v.paused; if (held) v.pause(); else play(); });
+  };
+  watch(document.getElementById('lake-loop')); addEventListener('DOMContentLoaded', () => document.querySelectorAll('#lake video.onsight').forEach(watch));
 }
 </script>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
-<div><dt>To find</dt><dd>40 photographs and 14 things lost in the mud</dd></div>
+<div><dt>To find</dt><dd>43 photographs for Grandma, 314 old ones, 14 things lost in the mud</dd></div>
 <div><dt>The day</dt><dd>Six in the morning to ten at night, wound forward and back by hand</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
@@ -368,16 +370,16 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <div>
 <h3>A photograph you can stand on</h3>
 <p class="q">The bridge is out. It wasn't, that day.</p>
-<p>Thirty people, a circus elephant and a very angry goose go about one day in the village. You see them only through the viewfinder, in the exact spot where you stand.</p>
+<p>Fifty people, a circus elephant and a very angry goose go about one day in the village. You see them only through the viewfinder, in the exact spot where you stand.</p>
 <p>What fits into the picture comes along, as solid as it was, until you take the next one. A handcart gets you over the rubble, a ladder up to a balcony, the elephant's back over a locked gate. Some photographs are for other people: a woman has waited at the well for sixty years to see who was late.</p>
 <p>Grandma gives the clues over the phone, and never the whole of one: "When she walked the rope, just one person in the village didn't look up."</p>
 </div>
 <div>
 <h3>What playtesters said, and what changed</h3>
 <dl class="said">
-<div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. Two of the 40 still need things to line up.</dd></div>
+<div><dt>Everything is about lining things up</dt><dd>A clue now asks for a person, a place and an hour. Two of the 43 still need things to line up.</dd></div>
 <div><dt>It's boring, nothing in it is new</dt><dd>What came along used to stand there like a cut-out. Now a photograph has a few seconds of life left in it: the goose goes for the bridegroom, and the fishmonger of 1962 is asked if he takes cards.</dd></div>
-<div><dt>It's small, and it's empty</dt><dd>Fields, a river and a pagoda went around the village, and today's visitors into it: dancers, a tour group, a wedding, a dog that sniffs out what was lost.</dd></div>
+<div><dt>It's small, and it's empty</dt><dd>Fields and a pagoda went around the village, and today's visitors into it. Then a script looked round from 591 places and counted what there was to see. The barest were behind the red doors and behind the houses, so that is where the mahjong table and the dyer's yard are now.</dd></div>
 <div><dt>I can't tell why it doesn't count</dt><dd>The lights under a clue fill up as the picture gets closer, and the print says what is wrong with it, such as "Right one, wrong time".</dd></div>
 <div><dt>Some are too obvious</dt><dd>Newer clues take two steps. In three of them, what you do today changes that day: hand a girl a pear, and there is a sixty-year-old tree.</dd></div>
 </dl>
@@ -401,6 +403,22 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </div>
 <div class="bal">
 <div>
+<h3>Where was this taken?</h3>
+<p>The story has an end, so the village needed something for the day after. You get an old photograph and three pieces of film. Find the spot, turn to the hour, take the same picture. Shadows, roofs and who was where at half past nine are all evidence, and people in the street will look at it if you ask them.</p>
+<p>There is one a day for everybody, or five on a roll with eight pieces of film, so you decide which three to try again. What you send a friend is a picture: your five next to the real ones, the points in red pencil, and the way you walked as a line without the map. The square on it opens the same five.</p>
+</div>
+<figure style="margin:0"><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/lr-where.jpg" aria-label="An old photograph of a canal at dusk in the corner of the screen. Somebody walks along the flooded canal, holds up the camera, turns the day from noon to a quarter past seven, and takes the same picture"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-remembers-where.mp4" type="video/mp4"></video></div><figcaption>One metre off, right on time.</figcaption></figure>
+</div>
+<div class="bal chatrow">
+<figure style="margin:0"><div class="shot chat"><img src="img/lr-roll.jpg" width="810" height="1080" loading="lazy" alt="A page from a lined notebook. Five photographs, the left half of each is the old one and the right half the player's. Points in red pencil, the total circled. Below, a wandering blue line with five numbered dots, and a QR code"></div><figcaption>The picture you send. The line is the way you walked.</figcaption></figure>
+<div>
+<h3>Behind the red doors</h3>
+<p>Doors that don't open were the obvious thing to fix, and they became the better idea: people do other things behind a door than in front of one. Three women need a fourth for mahjong. A man sings in the bath. Somebody is born at half past eight in the evening.</p>
+<p>The viewfinder can't look through a door. Hold it up to one and you can hear whether anybody is in. To see it, find your way into the ruin and take the picture from inside.</p>
+</div>
+</div>
+<div class="bal">
+<div>
 <h3>Checked by walking</h3>
 <p>A solver goes everywhere that feet can get, about 37,000 places in the village alone, and tries the camera from there. If a clue has no answer, or can't be solved from where Grandma's hint sends you, the test fails.</p>
 <p>A test player then walks the game from the first minute and takes the pictures one after another, by the same rules as everybody else.</p>
@@ -413,6 +431,9 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure style="margin:0"><div class="shot"><img src="img/lr-whole.jpg" width="1200" height="675" loading="lazy" alt="Everybody from 1962 stands in rows on benches in today's flooded square: a boy, a clown, a blind fiddler, an opera singer, and in the middle the photographer, waving. His camera stands on its tripod in front of them. He says: And this time, neither will I"></div><figcaption>He never made it into his own group picture. Now he does.</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="img/lr-seek.jpg" width="1200" height="675" loading="lazy" alt="In the viewfinder a girl in a red dress stands right in front of the camera and waves. She says: I've been here all the time"></div><figcaption>Hide and seek. The last clue is "The last time, I didn't hide."</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="img/lr-together.jpg" width="1200" height="675" loading="lazy" alt="A girl in a red dress and a boy stand on a bench; next to them the player in a yellow raincoat makes a V sign, and a dog sits in front"></div><figcaption>With the self-timer you can stand next to Grandma. She is eight.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-mahjong.jpg" width="1200" height="675" loading="lazy" alt="Three women sit with their mahjong tiles in a ruined room without a roof. Next to them stands the player in a yellow raincoat and makes a V sign"></div><figcaption>They were one short. Not any more.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-bath.jpg" width="1200" height="675" loading="lazy" alt="A man sings in a wooden tub full of foam and a rubber duck, in the ruin of his house. The player stands next to him"></div><figcaption>Somebody opened his door.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="img/lr-boat.jpg" width="1200" height="675" loading="lazy" alt="An unfinished boat on trestles. The left half is today, black ribs above a pale lake; the right half is that day, new wood on green grass"></div><figcaption>A boat that was never finished, then and now.</figcaption></figure>
 </div>
 </div></section>
 
