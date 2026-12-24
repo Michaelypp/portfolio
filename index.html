@@ -144,6 +144,9 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #lake .chat{max-width:340px;margin:0 auto}
 #lake .chat img{width:100%;height:auto;display:block}
 #lake .chatrow figcaption{text-align:center}
+#lake .send .chat{max-width:300px}
+#lake .send video{aspect-ratio:9/16}
+@media(min-width:821px){#lake .send{grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,72px)}#lake .send p{max-width:60ch}}
 @media(max-width:820px){#lake .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}#lake .thumbs figure,#lake .thumbs figure:nth-child(2){grid-column:span 1}#lake .thumbs figure:first-child{grid-column:span 2}}
 #lake .stand{row-gap:18px}
 #lake .stand h3{grid-column:1/-1;margin:0}
@@ -226,7 +229,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure><div class="shot"><img src="img/lr-after.jpg" width="960" height="540" loading="lazy" alt="The same square at the same moment. Only Grandma talks. The woman with the teapot stands under the tree, and a yellow pin marks somebody with a question"></div><figcaption>After: only Grandma, and you can see the square.</figcaption></figure>
 </div>
 </div>
-<figure class="all"><div class="shot"><img src="img/lr-all.jpg" width="1600" height="840" loading="lazy" alt="Everybody from 1962 in five rows on a lake that mirrors them: a man in his tub, two chess players with their table, a clown, a strongman with a barbell, a woman in her bed, an elephant, a donkey, and in the middle the player in a yellow raincoat"></div><figcaption>All 59 of them. That takes more than ten pictures.</figcaption></figure>
+<figure class="all"><div class="shot"><img src="img/lr-all.jpg" width="1600" height="840" loading="lazy" alt="Dusk. Everybody from 1962 in five rows on a lake that mirrors them: a man in his tub, two chess players with their table, a clown, a strongman with a barbell, a woman in her bed, an elephant, a donkey, and in the middle the player in a yellow raincoat. Dozens of paper lanterns rise over their heads"></div><figcaption>All 59 of them. That takes more than ten pictures. One lantern for everybody who came back.</figcaption></figure>
 <div class="bal crowd">
 <div>
 <h3>Nobody leaves</h3>
@@ -234,6 +237,14 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <p>Whoever has come back is missing from that day, so no crowd can be used twice. Out on the water they carry on with the timetables they already had, and the grey goes away where they are. There are 59 heads. A search through 330,000 possible pictures got 48 of them with ten.</p>
 </div>
 <figure style="margin:0"><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/lr-stay.jpg" aria-label="A grey, empty street. Sixteen people are in the viewfinder; after the click they step out one by one and the sky turns blue. More pictures follow, and in the end all of them line up on the lake, the player runs into the middle, and a countdown ends in a group picture"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-remembers-stay.mp4" type="video/mp4"></video></div><figcaption>Sixteen in the first picture. The more of them there are, the less grey it is.</figcaption></figure>
+</div>
+<div class="bal send">
+<figure style="margin:0"><div class="shot chat"><video class="onsight" muted loop playsinline preload="none" width="540" height="960" poster="img/lr-reel.jpg" aria-label="An upright film. Ten photographs drop onto a grey lake one after the other, rows of people fill up behind them and a yellow number counts to 47. The sky turns blue, then it gets dark and lanterns rise. How many can you get?"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-remembers-reel.mp4" type="video/mp4"></video></div></figure>
+<div>
+<h3>Something to send</h3>
+<p>A score isn't much to look at in a chat. So at the end of a roll the game cuts an upright film out of it, sixteen seconds long: your ten pictures drop onto the water, and with each of them the rows behind fill up. Then the shutter, and then it gets dark and everybody who came back lets a lantern go. A better roll also makes a better picture.</p>
+<p>The game draws it live while the browser records it, so nothing is uploaded and there is no server. The link that goes with it starts the same ten pictures, with your number as the one to beat.</p>
+</div>
 </div>
 <div class="bal chatrow">
 <div>
@@ -273,7 +284,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <p>A solver goes everywhere that feet can get, about 37,000 places in the village alone, and tries the camera from there. If a clue has no answer, or can't be solved from where Grandma's hint sends you, the test fails.</p>
 <p>A test player then walks the game from the first minute and takes the pictures one after another, by the same rules as everybody else.</p>
 </div>
-<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lr-title.jpg" src="media/lake-remembers-trailer.mp4" aria-label="What the Lake Remembers, trailer"></video></div><figcaption>Trailer, 86 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
+<figure style="margin:0"><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/lr-title.jpg" src="media/lake-remembers-trailer.mp4" aria-label="What the Lake Remembers, trailer"></video></div><figcaption>Trailer, 94 seconds, with sound. The game films itself from a storyboard, one frame at a time.</figcaption></figure>
 </div>
 <div class="thumbs">
 <figure style="margin:0"><div class="shot"><img src="img/lr-pagoda.jpg" width="1200" height="675" loading="lazy" alt="The village seen from the pagoda. The left half is a pale lake with ruins in it, the right half the same view at sunset sixty years ago, with roofs, trees and smoke from the chimneys"></div><figcaption>From the pagoda: today on the left, that evening on the right.</figcaption></figure>
