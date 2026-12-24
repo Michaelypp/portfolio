@@ -155,6 +155,9 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 #lake .board h3{grid-column:1/-1;font-size:clamp(24px,3vw,32px);margin-bottom:8px}
 #lake .ba{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;padding-left:4px}
 #lake .said{display:contents}
+#lake .all{margin:clamp(40px,5vw,64px) 0 0}
+#lake .all img{width:100%;height:auto}
+#lake .crowd{margin-top:clamp(24px,3vw,36px)}
 #lake .said div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 #lake .said dt{font:700 17px/1.35 "Alegreya Sans",sans-serif;color:var(--gold)}
 #lake .said dd{margin:4px 0 0}
@@ -187,7 +190,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </script>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop and phone browsers, in English and Chinese</dd></div>
-<div><dt>To find</dt><dd>43 photographs for Grandma, 314 old ones, 14 things lost in the mud</dd></div>
+<div><dt>To find</dt><dd>43 photographs for Grandma, 314 old ones, 59 people to bring back</dd></div>
 <div><dt>The day</dt><dd>Six in the morning to ten at night, wound forward and back by hand</dd></div>
 <div><dt>Built with</dt><dd>JavaScript, WebGL2 and Web Audio, no engine</dd></div>
 </dl>
@@ -222,6 +225,15 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure><div class="shot"><img src="img/lr-before.jpg" width="960" height="540" loading="lazy" alt="The village square with dancers and tourists. Four speech bubbles overlap, one of them still empty, Grandma talks underneath, a key hint sits below that, and a woman with a teapot fills the middle of the screen"></div><figcaption>Before: six seconds after a photograph, five people talk at once.</figcaption></figure>
 <figure><div class="shot"><img src="img/lr-after.jpg" width="960" height="540" loading="lazy" alt="The same square at the same moment. Only Grandma talks. The woman with the teapot stands under the tree, and a yellow pin marks somebody with a question"></div><figcaption>After: only Grandma, and you can see the square.</figcaption></figure>
 </div>
+</div>
+<figure class="all"><div class="shot"><img src="img/lr-all.jpg" width="1600" height="840" loading="lazy" alt="Everybody from 1962 in five rows on a lake that mirrors them: a man in his tub, two chess players with their table, a clown, a strongman with a barbell, a woman in her bed, an elephant, a donkey, and in the middle the player in a yellow raincoat"></div><figcaption>All 59 of them. That takes more than ten pictures.</figcaption></figure>
+<div class="bal crowd">
+<div>
+<h3>Nobody leaves</h3>
+<p>The whole village rests on one rule: a photograph holds one moment, and the next one lets it go. This mode breaks it. Whoever is in the picture stays in today, you have ten pictures, and a number in the finder says how many would come if you pressed now.</p>
+<p>Whoever has come back is missing from that day, so no crowd can be used twice. Out on the water they carry on with the timetables they already had, and the grey goes away where they are. There are 59 heads. A search through 330,000 possible pictures got 48 of them with ten.</p>
+</div>
+<figure style="margin:0"><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/lr-stay.jpg" aria-label="A grey, empty street. Sixteen people are in the viewfinder; after the click they step out one by one and the sky turns blue. More pictures follow, and in the end all of them line up on the lake, the player runs into the middle, and a countdown ends in a group picture"><source media="(prefers-reduced-motion: no-preference)" src="media/lake-remembers-stay.mp4" type="video/mp4"></video></div><figcaption>Sixteen in the first picture. The more of them there are, the less grey it is.</figcaption></figure>
 </div>
 <div class="bal chatrow">
 <div>
