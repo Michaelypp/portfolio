@@ -20,21 +20,21 @@ progress{accent-color:#ffbc67;width:210px;height:6px}
 </head>
 <body>
 <main>
-<canvas id="game" tabindex="0" width="1280" height="720" aria-label="Borrowed Light. Move with WASD, use Space for the lantern, H for a hint and Esc to pause."></canvas>
+<canvas id="game" tabindex="0" width="1280" height="720" aria-label="Borrowed Light. Move with WASD, use Space for the lantern, Q for a preview, H for a hint and Esc to pause."></canvas>
 <div id="loading"><i></i><h1>BORROWED LIGHT</h1><progress max="1" aria-label="Loading the lake"></progress><span id="status" role="status">Lighting the lanterns…</span></div>
 <div id="turn">Turn your device sideways for a wider view.</div>
 </main>
-<script src="Build/3a4cd56cf0b6a952c1f929572dc91c0e.loader.js"></script>
+<script src="Build/5412378172354e586b829d22fac1fb53.loader.js"></script>
 <script>
 const canvas=document.getElementById("game");
 canvas.addEventListener("contextmenu",e=>e.preventDefault());
 createUnityInstance(canvas,{
-  dataUrl:"Build/f945db9e899ee516432d83158c85cc8b.data.unityweb",
+  dataUrl:"Build/1fcd466c1b356d049873a0890bf1bd10.data.unityweb",
   frameworkUrl:"Build/181278914e3b3d5a8e5c72d816e826db.framework.js.unityweb",
-  codeUrl:"Build/6a16e73bc331ec5dd12db8efc6fcf7c1.wasm.unityweb",
+  codeUrl:"Build/8b8eae0829ca6490960fd327cdd8358e.wasm.unityweb",
   streamingAssetsUrl:"StreamingAssets",
   autoSyncPersistentDataPath:true,
-  companyName:"Paper Ferry",productName:"Borrowed Light",productVersion:"1.1",
+  companyName:"Paper Ferry",productName:"Borrowed Light",productVersion:"1.2",
   devicePixelRatio:Math.min(devicePixelRatio,1.5,1600/canvas.clientWidth)
 },p=>document.querySelector("progress").value=p).then(()=>{
   document.getElementById("loading").remove();

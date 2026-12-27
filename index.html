@@ -442,6 +442,14 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 #borrowed-light .two figure{align-self:start}
 #borrowed-light .two strong{color:var(--gold)}
 #borrowed-light .bal p:last-child{margin-bottom:0}
+#borrowed-light .voyage{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+#borrowed-light .voyage fieldset{border:0;margin:0;padding:0;position:relative}
+#borrowed-light .voyage legend,#borrowed-light .voyage input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+#borrowed-light .voyage label{display:inline-flex;padding:10px 15px;min-height:44px;align-items:center;color:var(--mute);font:700 16px "Alegreya Sans",sans-serif;border-radius:9px 9px 0 0;background:var(--deep);cursor:pointer}
+#borrowed-light .voyage input:focus-visible+label{outline:2px solid var(--cy);outline-offset:2px}
+#borrowed-light .voyage input:checked+label{background:var(--gold);color:#142033}
+#borrowed-light .voyage .shot{border-top-left-radius:0}
+#outward:checked~.homeward-shot,#homeward:checked~.outward-shot{display:none}
 @media(max-width:820px){#borrowed-light .bal,#borrowed-light .two{grid-template-columns:1fr}}
 </style>
 <section id="borrowed-light" class="band"><div class="wrap">
@@ -458,7 +466,7 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="play/borrowed-light/gallery/poster.jpg" aria-label="A ghost sets down a lantern. Warm light travels around two mirrors and lifts the bridge. Later, a lotus opens on the other side of the lake."><source media="(prefers-reduced-motion: no-preference)" src="play/borrowed-light/gallery/crossings.mp4" type="video/mp4"></video></div><figcaption>Afterglow, First Bloom and Night Ferry. Click the video to pause or resume.</figcaption></figure>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop browsers with WebGL 2. Press L for Chinese or English.</dd></div>
-<div><dt>Length</dt><dd>18 crossings, including six Lotus Trials. Pick any crossing.</dd></div>
+<div><dt>Length</dt><dd>24 crossings in four chapters. Each puzzle saves its own progress.</dd></div>
 <div><dt>Played with</dt><dd>Click to walk, right-click for the lantern. WASD and Space work too.</dd></div>
 <div><dt>Built with</dt><dd>Unity 6, C# and custom shaders</dd></div>
 </dl>
@@ -472,11 +480,26 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <div class="bal">
 <div>
 <h3>One lantern, two flowers</h3>
-<p>In an early playtest, all twelve crossings took under five minutes. The last one needed just three lantern placements. The new finale has five fireflies, two wells and a pair of pink lotuses that have to bloom together.</p>
+<p>In an early playtest, all twelve crossings took under five minutes. The last one needed just three lantern placements. The last Lotus Trial now has five fireflies, two wells and a pair of pink lotuses that have to bloom together.</p>
 <p>The trick is to find a stone that lights both flowers, then leave the lantern there while you walk away. Even the best route takes thirteen placements. The game counts them for a gold seal, so you can take all the time you like.</p>
 <p>The hint key uses the same pathfinder that checks each puzzle. It starts wherever you are and shows one move at a time.</p>
 </div>
 <figure><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/night-ferry.webp" width="1440" height="810" alt="Two pink lotuses glow on a broad lake, with a ghost on the left, the red gate on the right and five fireflies to find."></div><figcaption>Night Ferry, crossing 18. Both pink bridges rise together.</figcaption></figure>
+</div>
+<div class="bal voyage">
+<fieldset>
+<legend>Compare the two journeys across the same stretch of water</legend>
+<input type="radio" name="journey" id="outward" checked><label for="outward">13 · Outward</label>
+<input type="radio" name="journey" id="homeward"><label for="homeward">19 · Return</label>
+<figure class="outward-shot"><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/outward.webp" width="1440" height="810" alt="The ghost starts on the left, with two gold fireflies and the gate on the right."></div><figcaption>First Bloom. Either firefly can come along. Four placements earn a gold seal.</figcaption></figure>
+<figure class="homeward-shot"><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/return.webp" width="1440" height="810" alt="The ghost starts on the right. The first firefly on the way back is asleep and glows blue."></div><figcaption>Upstream. The gate is on the left. The shortest way home now takes six placements.</figcaption></figure>
+</fieldset>
+<div>
+<h3>The one you walk past</h3>
+<p>Switch to the return trip. The firefly closest to you is blue, fast asleep. You can walk right over it. It only wakes up when you reach its friend across the water.</p>
+<p>That changes the question at the pink bridge. Where can you leave the lantern so you can cross twice? The last six puzzles revisit familiar shores with a different order to work out.</p>
+<p>Press Q to try a stone in cool blue light. The bridges move, but the trial costs nothing. Shift + Z takes you back to just before your last real placement.</p>
+</div>
 </div>
 </div></section>
 <!-- /borrowed-light -->
