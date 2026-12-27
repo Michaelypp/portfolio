@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: the browser games What the Lake Remembers and The Birds Still Sing, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: the browser games What the Lake Remembers, The Birds Still Sing and Borrowed Light, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#birds">The Birds Still Sing</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#birds">The Birds Still Sing</a><a href="#borrowed-light">Borrowed Light</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -60,6 +60,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <div class="btns">
 <a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play What the Lake Remembers</a>
 <a class="btn" href="https://michaelypp.github.io/birds-still-sing/">Play The Birds Still Sing</a>
+<a class="btn" href="play/borrowed-light/">Play Borrowed Light</a>
 <a class="btn" href="https://michaelypp.github.io/Roll-with-ghost/">Play Roll with Ghost</a>
 <a class="btn" href="https://github.com/Michaelypp">GitHub</a>
 <a class="btn" href="#about">Contact</a>
@@ -421,13 +422,64 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 </div></section>
 <script>
 // the loops load and play only while they are on screen; a click pauses them
-addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds video.onsight').forEach((v) => {
+addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds video.onsight, #borrowed-light video.onsight').forEach((v) => {
   let held = false; const play = () => v.play().catch(() => {});
   new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!held) play(); }, { rootMargin: '150px' }).observe(v);
   v.addEventListener('click', () => { held = !v.paused; if (held) v.pause(); else play(); });
 }));
 </script>
 <!-- /birds -->
+
+<!-- borrowed-light -->
+<style>
+#borrowed-light{background:#0b1827;--deep:#102338;--line:#28445c;--gold:#ffd18a;--cy:#9cdee8}
+#borrowed-light .head .btns,#borrowed-light figure{margin:0}
+#borrowed-light video,#borrowed-light img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#0b1827}
+#borrowed-light figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+#borrowed-light .facts{margin:28px 0 clamp(36px,4vw,52px)}
+#borrowed-light .two{gap:clamp(14px,2vw,28px)}
+#borrowed-light .two h3{grid-column:1/-1;margin-bottom:0}
+#borrowed-light .two figure{align-self:start}
+#borrowed-light .two strong{color:var(--gold)}
+#borrowed-light .bal p:last-child{margin-bottom:0}
+@media(max-width:820px){#borrowed-light .bal,#borrowed-light .two{grid-template-columns:1fr}}
+</style>
+<section id="borrowed-light" class="band"><div class="wrap">
+<div class="head">
+<div>
+<p class="lab">Browser game and Unity project</p>
+<h2>Borrowed Light</h2>
+<p>A little ghost has one lantern and a lake full of lost fireflies. Put the lantern down and a bridge rises out of the water. Call it back and the bridge sinks behind you. In Chinese the game is called <span lang="zh-CN">借光</span>.</p>
+</div>
+<div class="btns">
+<a class="btn main" href="play/borrowed-light/">Play in the browser</a>
+</div>
+</div>
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="play/borrowed-light/gallery/poster.jpg" aria-label="A ghost sets down a lantern. Warm light travels around two mirrors and lifts the bridge. Later, a lotus opens on the other side of the lake."><source media="(prefers-reduced-motion: no-preference)" src="play/borrowed-light/gallery/crossings.mp4" type="video/mp4"></video></div><figcaption>Afterglow, First Bloom and Night Ferry. Click the video to pause or resume.</figcaption></figure>
+<dl class="facts">
+<div><dt>Plays on</dt><dd>Desktop browsers with WebGL 2. Press L for Chinese or English.</dd></div>
+<div><dt>Length</dt><dd>18 crossings, including six Lotus Trials. Pick any crossing.</dd></div>
+<div><dt>Played with</dt><dd>Click to walk, right-click for the lantern. WASD and Space work too.</dd></div>
+<div><dt>Built with</dt><dd>Unity 6, C# and custom shaders</dd></div>
+</dl>
+<div class="two">
+<h3>What does the dark hold up?</h3>
+<div><p>Look at the two blue planks beside the ghost. They need darkness. Set the lantern right beside them and the gold plank at the far end comes up, but the path to it sinks.</p></div>
+<div><p>Move two stones down and send the light the long way round. The mirrors turn it twice. The gold planks come up, and the two blue ones stay where they are.</p></div>
+<figure><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/before.webp" width="1440" height="810" alt="In the earlier version of Afterglow, thin yellow lines extend past the bridges into open water."></div><figcaption><strong>First pass.</strong> The lines showed where the light went, all at once. They looked like a diagram laid over the lake.</figcaption></figure>
+<figure><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/after.webp" width="1440" height="810" alt="The revised crossing with warm reflections under the mirrors and the blue planks still floating."></div><figcaption><strong>Second pass.</strong> A soft wave travels over the water. Each plank rises as the light reaches it.</figcaption></figure>
+</div>
+<div class="bal">
+<div>
+<h3>One lantern, two flowers</h3>
+<p>In an early playtest, all twelve crossings took under five minutes. The last one needed just three lantern placements. The new finale has five fireflies, two wells and a pair of pink lotuses that have to bloom together.</p>
+<p>The trick is to find a stone that lights both flowers, then leave the lantern there while you walk away. Even the best route takes thirteen placements. The game counts them for a gold seal, so you can take all the time you like.</p>
+<p>The hint key uses the same pathfinder that checks each puzzle. It starts wherever you are and shows one move at a time.</p>
+</div>
+<figure><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/night-ferry.webp" width="1440" height="810" alt="Two pink lotuses glow on a broad lake, with a ghost on the left, the red gate on the right and five fireflies to find."></div><figcaption>Night Ferry, crossing 18. Both pink bridges rise together.</figcaption></figure>
+</div>
+</div></section>
+<!-- /borrowed-light -->
 
 <section id="ghost" class="band"><div class="wrap">
 <div class="head">
