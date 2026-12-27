@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: the browser game What the Lake Remembers, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: the browser games What the Lake Remembers and The Birds Still Sing, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#birds">The Birds Still Sing</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -59,6 +59,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <p>B.S. Computer Science: Game Design and B.S. Robotics Engineering, graduating June 2028. Looking for a Summer 2027 internship in game design, technical design or gameplay engineering.</p>
 <div class="btns">
 <a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play What the Lake Remembers</a>
+<a class="btn" href="https://michaelypp.github.io/birds-still-sing/">Play The Birds Still Sing</a>
 <a class="btn" href="https://michaelypp.github.io/Roll-with-ghost/">Play Roll with Ghost</a>
 <a class="btn" href="https://github.com/Michaelypp">GitHub</a>
 <a class="btn" href="#about">Contact</a>
@@ -297,6 +298,136 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure style="margin:0"><div class="shot"><img src="img/lr-boat.jpg" width="1200" height="675" loading="lazy" alt="An unfinished boat on trestles. The left half is today, black ribs above a pale lake; the right half is that day, new wood on green grass"></div><figcaption>A boat that was never finished, then and now.</figcaption></figure>
 </div>
 </div></section>
+
+<!-- birds -->
+<style>
+#birds{background:#1a110a;--felt:#2a1b10;--deep:#22160d;--line:#4b3522;--gold:#ffc65a;--cy:#8ff0d8}
+#birds .head .btns{margin:0}
+#birds video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#120b07}
+#birds figure{margin:0}
+#birds figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+#birds .facts{margin:28px 0 clamp(36px,4vw,52px)}
+#birds .stand{row-gap:18px}
+#birds .stand h3{grid-column:1/-1;margin:0}
+#birds .stand p:last-child{margin-bottom:0}
+#birds .stand+.stand,#birds .board+.stand{margin-top:clamp(40px,5vw,64px)}
+#birds mark{background:none;color:var(--gold);font-weight:700}
+#birds .bal.flip>figure{order:-1}
+#birds .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(40px,5vw,64px)}
+#birds .board h3{grid-column:1/-1;font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+#birds .said{display:contents}
+#birds .said div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+#birds .said .long{grid-column:span 2}
+#birds .said dt{font:700 17px/1.35 "Alegreya Sans",sans-serif;color:var(--gold)}
+#birds .said dd{margin:4px 0 0}
+#birds .thumbs{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(32px,4vw,48px)}
+#birds .thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:821px){#birds .bal.flip{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+@media(max-width:820px){#birds .bal.flip>figure{order:0}#birds .board{grid-template-columns:repeat(2,minmax(0,1fr))}#birds .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#birds .board{grid-template-columns:minmax(0,1fr)}#birds .said .long{grid-column:auto}}
+</style>
+<section id="birds" class="band"><div class="wrap">
+<div class="head">
+<div>
+<p class="lab">Browser game and Unity project</p>
+<h2>The Birds Still Sing</h2>
+<p>A canary goes abroad to study, in the best cage the family could afford. A fifteen-minute story about university, AI and what you tell your mother on the phone, played with five notes. In Chinese it's called <span lang="zh-CN">鸟儿还在唱</span>.</p>
+</div>
+<div class="btns">
+<a class="btn main" href="https://michaelypp.github.io/birds-still-sing/">Play in the browser</a>
+<a class="btn" href="https://github.com/Michaelypp/birds-still-sing">View the code</a>
+</div>
+</div>
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/bs-loop.jpg" aria-label="Black. A canary sings one note, and a ring of light runs out from it and draws the lines of a cave. It flies on and sings, sleeping birds on ledges wake up in colour, and one of them says: I studied translation. The words on the screen: Sing first. Then you see."><source media="(prefers-reduced-motion: no-preference)" src="media/birds-still-sing-loop.mp4" type="video/mp4"></video></div><figcaption>Chapter eight. Every note runs ahead as a ring of light and draws the rock it touches.</figcaption></figure>
+<dl class="facts">
+<div><dt>Plays on</dt><dd>Any browser with WebGL2, in English and Chinese</dd></div>
+<div><dt>Length</dt><dd>Ten chapters, about fifteen minutes. You can't lose</dd></div>
+<div><dt>Played with</dt><dd>Five notes on the keys 1 to 5, or plucked with the mouse</dd></div>
+<div><dt>Built with</dt><dd>JavaScript and three.js, then again in C# and Unity 6</dd></div>
+</dl>
+<div class="two stand">
+<h3>Five notes, and what becomes of them</h3>
+<div>
+<p class="q">They bought me the best cage they could afford.</p>
+<p>The five front bars of the cage are five notes. Mom hums one, you sing it back, and one more bar comes down with a price tag on it: Dad's car, Mom's necklace, eighteen years of their lives. That's the tutorial, and it's also what the story is about.</p>
+</div>
+<div>
+<p>After that the same five keys are homework, a friend at a party and a song for your mother. Then the lights go out, and they're a lamp: in the mine you can't see where you're going until you've sung.</p>
+<p>You make that song up yourself, on the phone in chapter five. The game keeps it. In the dark it's what wakes the others, and when you come home it's what she hums.</p>
+</div>
+</div>
+<div class="bal">
+<div>
+<h3>Whatever you say, it comes out as "I'm fine"</h3>
+<p>Mom calls from tomorrow, sixteen hours ahead. You pick an honest answer, and then the letters start to fall. The ones that stay are what you end up saying.</p>
+<p>The sentences are written that way: <mark>I'm</mark> <mark>f</mark>all<mark>i</mark>ng behi<mark>n</mark>d in <mark>e</mark>verything. There are six of them, each also in Chinese, where the characters left over are <span lang="zh-CN">挺好的</span>. Ask her how things are at home, and hers fall apart the same way.</p>
+<p>In the last chapter they ask once more. That time, not a single letter falls.</p>
+</div>
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/bs-fine.jpg" aria-label="A dark room at night, a canary in its cage in front of a lit phone. On the phone an older bird with glasses asks: How are your classes? The answer, I'm falling behind in everything, loses its letters one by one until I'm fine is left. She says: Good. That's good."><source media="(prefers-reduced-motion: no-preference)" src="media/birds-still-sing-fine.mp4" type="video/mp4"></video></div><figcaption>"How are your classes?"</figcaption></figure>
+</div>
+<div class="bal flip">
+<div>
+<h3>The better your grades, the less you play</h3>
+<p>In week one you sing every note. Your new classmate, Parrot 1.0, asks to hear it again and has it. Parrot 2.0 finishes the line before you do. In week four homework is due in three seconds, and a Tab key turns up. From then on it's A+ after A+, and at the end the screen shows how many notes you sang yourself.</p>
+<p>Then the music stops, and the game asks for the line from week one, with nothing to read it from. If it's gone, that isn't a game over: Parrot 1.0, long switched off, lies in the mine five chapters later, and that line is the only one it knows.</p>
+</div>
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/bs-class.jpg" aria-label="A lecture hall full of birds in cages. The canary sings three notes, a white egg with one green eye repeats them. Then the weeks race by, a Tab key flashes, red A+ marks pile up, and the birds in the seats turn into eggs with screens, until the hall is dark: I was the only one left in the room still breathing."><source media="(prefers-reduced-motion: no-preference)" src="media/birds-still-sing-class.mp4" type="video/mp4"></video></div><figcaption>Fifteen weeks in twelve seconds.</figcaption></figure>
+</div>
+<div class="bal">
+<div>
+<h3>Three hundred applications</h3>
+<p>One press sends one letter. By the fourth, one press throws a handful, in every direction at once. The 46 jobs go from junior game designer down to scarecrow, and the answers get as silly as the jobs. "Fried chicken shop: you may have misunderstood."</p>
+<p>The answers are paper, and the paper rises. In the corner a number counts down from 90: the days of unemployment a student visa allows after graduation. Once the paper is over the roof of the cage, it turns out that the door was never locked.</p>
+</div>
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/bs-letters.jpg" aria-label="A pale canary in a cage on a sea of paper throws paper planes in all directions, each with a job on it: level designer, boba shaker, parrot keeper. Polite refusals come down, the paper rises over the cage, and the counter says 300 sent, 299 replies"><source media="(prefers-reduced-motion: no-preference)" src="media/birds-still-sing-letters.mp4" type="video/mp4"></video></div><figcaption>300 sent, 299 replies.</figcaption></figure>
+</div>
+<div class="board">
+<h3>What the first playthroughs turned up, and what changed</h3>
+<dl class="said">
+<div class="long"><dt>Going back and forth in the mine, not knowing what's next</dt><dd>You could fly past Parrot 1.0 and on through the bad air, while the story was waiting for it. Now the bad air turns you back alone, with a cough and a tune from behind. After 12 seconds without progress the right place calls, after 24 a light flies ahead, and only after 40 there's a line of text, which can be closed.</dd></div>
+<div><dt>Did it hear me?</dt><dd>Three circles over a sleeping bird count the notes it has heard. A wrong note shows up where it was sung, and R plays the phrase again.</dd></div>
+<div><dt>Is it still playing, or is it my turn?</dt><dd>A small sign in the corner says which, and it shakes when a key does nothing.</dd></div>
+<div><dt>The class sounds like rustling paper</dt><dd>It was noise. Now nine small birds sing the week's phrase together, and the choir thins out as machines take the seats.</dd></div>
+<div><dt>Why do all the letters fly the same way?</dt><dd>They go everywhere now, and the bird spins to throw them. The list of jobs got longer and a lot funnier.</dd></div>
+<div><dt>Mom's thought can't be read against the window</dt><dd>The window dims while she thinks it, and the sentence stays until there was time to read it.</dd></div>
+<div class="long"><dt>And what stayed</dt><dd>The Tab key that takes over, the words that fall apart, and the long pauses. They're uncomfortable, and they're meant to be.</dd></div>
+</dl>
+</div>
+<div class="two stand">
+<h3>Written twice</h3>
+<div>
+<p>Every chapter is named after a saying, and sayings don't translate. <span lang="zh-CN">望子成龙</span> is the hope that your child will become a dragon. With one character changed, <span lang="zh-CN">望子成笼</span>, the dragon is a cage. In English that chapter is called "Nest Egg".</p>
+</div>
+<div>
+<p>Every sentence in both languages, every melody and every number that sets the difficulty is in one file, and the browser version and the Unity version read the same one. A line can be changed, or a level made easier, without opening a script.</p>
+</div>
+</div>
+<div class="bal">
+<div>
+<h3>Everything sings in tune</h3>
+<p>All 94 sounds are synthesised. Every voice and every instrument has the same five notes, so whatever you sing fits what is playing. Crowds are birds too: the laughter at the party is a lot of falling chirps.</p>
+<p>A script sings its way through all ten chapters in both languages to see that nobody gets stuck, and another one presses keys at random to see what breaks.</p>
+</div>
+<figure><div class="shot"><video controls playsinline preload="none" width="1280" height="720" poster="img/bs-title.jpg" src="media/birds-still-sing-trailer.mp4" aria-label="The Birds Still Sing, trailer"></video></div><figcaption>Trailer, 93 seconds, with sound. The game films itself, one frame at a time, and plays its own music.</figcaption></figure>
+</div>
+<div class="thumbs">
+<figure><div class="shot"><img src="img/bs-cage.jpg" width="1200" height="675" loading="lazy" alt="A bright balcony. A yellow canary stands on a round golden plate while the bars of its cage come down one by one. A price tag reads: Grandma's savings. What would I spend it on?"></div><figcaption>Every bar is something they gave up.</figcaption></figure>
+<figure><div class="shot"><img src="img/bs-plane.jpg" width="1200" height="675" loading="lazy" alt="The cage is strapped into a plane seat, evening light in the windows. Its label says: live animal, F-1, one way. The loudspeaker: We are experiencing some turbulence. Please remain in your cage."></div><figcaption>The first flight. The turbulence is you, flapping.</figcaption></figure>
+<figure><div class="shot"><img src="img/bs-party.jpg" width="1200" height="675" loading="lazy" alt="A party in purple light, everybody in a cage of their own. The canary has gone a little green, a red cup floats in front of it, and it thinks: This is awful. Dozens of eyes glow in the dark"></div><figcaption>It thinks one thing. The translator says "Oh yeah. That's good."</figcaption></figure>
+<figure><div class="shot"><img src="img/bs-lift.jpg" width="1200" height="675" loading="lazy" alt="The cage goes down a dark shaft. A ring of light shows the rock and names of jobs: Bank tellers, Cashiers, Translators"></div><figcaption>After graduation the lift goes down, past 43 jobs that used to be somebody's.</figcaption></figure>
+<figure><div class="shot"><img src="img/bs-you.jpg" width="1200" height="675" loading="lazy" alt="The bottom of the shaft. The cage hangs still in the dark, and next to it stands one last word: YOU"></div><figcaption>The last name on the wall.</figcaption></figure>
+<figure><div class="shot"><img src="img/bs-dawn.jpg" width="1200" height="675" loading="lazy" alt="Night. A small glowing canary in front of a cliff with birds of all colours on its ledges, and hundreds of lights that answer in the dark"></div><figcaption>Hundreds of others, singing back.</figcaption></figure>
+</div>
+</div></section>
+<script>
+// the loops load and play only while they are on screen; a click pauses them
+addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds video.onsight').forEach((v) => {
+  let held = false; const play = () => v.play().catch(() => {});
+  new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!held) play(); }, { rootMargin: '150px' }).observe(v);
+  v.addEventListener('click', () => { held = !v.paused; if (held) v.pause(); else play(); });
+}));
+</script>
+<!-- /birds -->
 
 <section id="ghost" class="band"><div class="wrap">
 <div class="head">
