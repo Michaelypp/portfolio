@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Pu Yang portfolio</title>
-<meta name="description" content="Game design portfolio of Michael Pu Yang, UC Santa Cruz: the browser games What the Lake Remembers, The Birds Still Sing and Borrowed Light, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
+<meta name="description" content="Card and systems design portfolio of Michael Pu Yang, UC Santa Cruz: Tavern Tutor for Hearthstone Battlegrounds, the browser games What the Lake Remembers, The Birds Still Sing and Borrowed Light, design breakdowns of Roll with Ghost and its Last Call and Pact modes, two lighthouse levels (The Last Signal in Unreal, Storm Night in Unity), Sushi Conveyor, Cow Clicker, game jam projects and browser UI tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 </style>
 <nav><div class="wrap">
 <b>Michael Pu Yang</b>
-<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#birds">The Birds Still Sing</a><a href="#borrowed-light">Borrowed Light</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Plugins &amp; tools</a><a href="#about">About</a></div>
+<div class="scroll"><a href="#lake">What the Lake Remembers</a><a href="#birds">The Birds Still Sing</a><a href="#borrowed-light">Borrowed Light</a><a href="#ghost">Roll with Ghost</a><a href="#levels">Levels</a><a href="#work">More games</a><a href="#ui">Tavern Tutor &amp; tools</a><a href="#about">About</a></div>
 </div></nav>
 
 <style>
@@ -54,14 +54,13 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <header class="band hero"><div class="wrap">
 <div>
 <h1>Michael Pu Yang</h1>
-<p class="role">Computer Science: Game Design · UC Santa Cruz</p>
-<p>I design rules, test them with simulations and playtests, and build them myself in Unity, Unreal, Godot and TypeScript.</p>
-<p>B.S. Computer Science: Game Design and B.S. Robotics Engineering, graduating June 2028. Looking for a Summer 2027 internship in game design, technical design or gameplay engineering.</p>
+<p class="role">Card and systems designer · UC Santa Cruz</p>
+<p>I design rules, test them with simulations and more than ten playtesters, and build them myself in Unity, Unreal, Godot and TypeScript.</p>
+<p>B.S. Computer Science: Game Design and B.S. Robotics Engineering, graduating June 2028. Looking for a Summer 2027 game design internship.</p>
 <div class="btns">
-<a class="btn main" href="https://michaelypp.github.io/lake-believe/">Play What the Lake Remembers</a>
-<a class="btn" href="https://michaelypp.github.io/birds-still-sing/">Play The Birds Still Sing</a>
-<a class="btn" href="play/borrowed-light/">Play Borrowed Light</a>
+<a class="btn main" href="#tavern-tutor">Tavern Tutor for Hearthstone</a>
 <a class="btn" href="https://michaelypp.github.io/Roll-with-ghost/">Play Roll with Ghost</a>
+<a class="btn" href="resume/Michael_Pu_Yang_Resume.pdf">Resume (PDF)</a>
 <a class="btn" href="https://github.com/Michaelypp">GitHub</a>
 <a class="btn" href="#about">Contact</a>
 </div>
@@ -71,6 +70,57 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <figcaption>What the Lake Remembers: the street today, and the same street at 7:10 on the morning the circus came.</figcaption>
 </figure>
 </div></header>
+
+<style>
+.start{background:var(--deep);border-block:1px solid var(--line);padding-block:clamp(28px,3.2vw,44px)}
+.start h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:18px}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.path{background:var(--felt);border:1px solid var(--line);border-radius:12px;padding:18px 20px 20px}
+.path.first{border-color:var(--gold)}
+.path h3{font-size:20px;color:var(--gold);margin-bottom:14px}
+.path ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.path li{font-size:16px;line-height:1.45;color:var(--mute)}
+.path li>a:first-child{font:700 18px/1.4 "Alegreya Sans",sans-serif;color:var(--ink);text-decoration-color:var(--cy);text-underline-offset:3px}
+.path .play{display:inline-block;margin-left:8px;padding:2px 12px;border:1px solid var(--gold);border-radius:99px;font:700 14px/1.6 "Alegreya Sans",sans-serif;color:var(--gold);text-decoration:none}
+.path a:hover,.path a:focus-visible{color:var(--cy)}
+.path span{display:block}
+@media(max-width:900px){.paths{grid-template-columns:1fr}}
+.rest{margin-top:clamp(36px,4.4vw,56px)}
+.rest>summary{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:8px 18px;border:1px solid var(--cy);border-radius:8px;font:700 16px/1.35 "Alegreya Sans",sans-serif;cursor:pointer;list-style:none}
+.rest>summary::-webkit-details-marker{display:none}
+.rest>summary::after{content:"+";flex:none;color:var(--cy);font-size:22px;line-height:1}
+.rest[open]>summary::after{content:"\2212"}
+.rest>summary:hover,.rest>summary:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.rest>.stand{margin-top:clamp(40px,5vw,64px)}
+</style>
+<section class="band start" aria-labelledby="start-h"><div class="wrap">
+<h2 id="start-h">Where to start</h2>
+<div class="paths">
+<div class="path first">
+<h3>Cards and systems</h3>
+<ul>
+<li><a href="#tavern-tutor">Tavern Tutor</a><span>A Hearthstone plugin that scores every Battlegrounds card against your board and shows why.</span></li>
+<li><a href="#ghost">Roll with Ghost</a><a class="play" href="https://michaelypp.github.io/Roll-with-ghost/">Play</a><span>My own board game. In 2,000 simulated games the ghost won about 1 in 10, so I changed two rules.</span></li>
+<li><a href="#cozy-coffee">Cozy Coffee</a><a class="play" href="https://michaelypp.github.io/S6/">Play</a><span>An incremental economy where each purchase raises the next price by 15%.</span></li>
+</ul>
+</div>
+<div class="path">
+<h3>Level design</h3>
+<ul>
+<li><a href="#last-signal">The Last Signal</a><span>Unreal. Four floors of a lighthouse tell the story with no dialogue.</span></li>
+<li><a href="#storm-night">Storm Night</a><span>Unity. A co-op climb for one to four players, built on grip and weight.</span></li>
+</ul>
+</div>
+<div class="path">
+<h3>Story and puzzles</h3>
+<ul>
+<li><a href="#lake">What the Lake Remembers</a><a class="play" href="https://michaelypp.github.io/lake-believe/">Play</a><span>Photograph the past, then stand on what you caught.</span></li>
+<li><a href="#birds">The Birds Still Sing</a><a class="play" href="https://michaelypp.github.io/birds-still-sing/">Play</a><span>A fifteen-minute story played with five notes.</span></li>
+<li><a href="#borrowed-light">Borrowed Light</a><a class="play" href="play/borrowed-light/">Play</a><span>One lantern, thirty crossings.</span></li>
+</ul>
+</div>
+</div>
+</div></section>
 
 <style>
 #ghost{background:var(--felt)}
@@ -172,7 +222,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <section id="lake" class="band"><div class="wrap">
 <div class="head">
 <div>
-<p class="lab">Browser game</p>
+<p class="lab">Browser game · solo · Dec 2026</p>
 <h2>What the Lake Remembers</h2>
 <p>A first-person photography game in a village that has been under a lake for sixty years. The viewfinder shows the day the circus came, and whatever is on your photograph comes along into today. Its Chinese name, <span lang="zh-CN">湖里湖涂</span>, is "muddled" respelled with lakes.</p>
 </div>
@@ -231,6 +281,8 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure><div class="shot"><img src="img/lr-after.jpg" width="960" height="540" loading="lazy" alt="The same square at the same moment. Only Grandma talks. The woman with the teapot stands under the tree, and a yellow pin marks somebody with a question"></div><figcaption>After: only Grandma, and you can see the square.</figcaption></figure>
 </div>
 </div>
+<details class="rest">
+<summary>Keep reading: the crowd, the photo quiz and how it’s tested</summary>
 <figure class="all"><div class="shot"><img src="img/lr-all.jpg" width="1600" height="840" loading="lazy" alt="Dusk. Everybody from 1962 in five rows on a lake that mirrors them: a man in his tub, two chess players with their table, a clown, a strongman with a barbell, a woman in her bed, an elephant, a donkey, and in the middle the player in a yellow raincoat. Dozens of paper lanterns rise over their heads"></div><figcaption>All 59 of them. That takes more than ten pictures. One lantern for everybody who came back.</figcaption></figure>
 <div class="bal crowd">
 <div>
@@ -298,6 +350,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure style="margin:0"><div class="shot"><img src="img/lr-bath.jpg" width="1200" height="675" loading="lazy" alt="A man sings in a wooden tub full of foam and a rubber duck, in the ruin of his house. The player stands next to him"></div><figcaption>Somebody opened his door.</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="img/lr-boat.jpg" width="1200" height="675" loading="lazy" alt="An unfinished boat on trestles. The left half is today, black ribs above a pale lake; the right half is that day, new wood on green grass"></div><figcaption>A boat that was never finished, then and now.</figcaption></figure>
 </div>
+</details>
 </div></section>
 
 <!-- birds -->
@@ -330,7 +383,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <section id="birds" class="band"><div class="wrap">
 <div class="head">
 <div>
-<p class="lab">Browser game and Unity project</p>
+<p class="lab">Browser game and Unity project · solo · Dec 2026</p>
 <h2>The Birds Still Sing</h2>
 <p>A canary goes abroad to study, in the best cage the family could afford. A fifteen-minute story about university, AI and what you tell your mother on the phone, played with five notes. In Chinese it's called <span lang="zh-CN">鸟儿还在唱</span>.</p>
 </div>
@@ -357,6 +410,20 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <p>You make that song up yourself, on the phone in chapter five. The game keeps it. In the dark it's what wakes the others, and when you come home it's what she hums.</p>
 </div>
 </div>
+<div class="board">
+<h3>What the first playthroughs turned up, and what changed</h3>
+<dl class="said">
+<div class="long"><dt>Going back and forth in the mine, not knowing what's next</dt><dd>You could fly past Parrot 1.0 and on through the bad air, while the story was waiting for it. Now the bad air turns you back alone, with a cough and a tune from behind. After 12 seconds without progress the right place calls, after 24 a light flies ahead, and only after 40 there's a line of text, which can be closed.</dd></div>
+<div><dt>Did it hear me?</dt><dd>Three circles over a sleeping bird count the notes it has heard. A wrong note shows up where it was sung, and R plays the phrase again.</dd></div>
+<div><dt>Is it still playing, or is it my turn?</dt><dd>A small sign in the corner says which, and it shakes when a key does nothing.</dd></div>
+<div><dt>The class sounds like rustling paper</dt><dd>It was noise. Now nine small birds sing the week's phrase together, and the choir thins out as machines take the seats.</dd></div>
+<div><dt>Why do all the letters fly the same way?</dt><dd>They go everywhere now, and the bird spins to throw them. The list of jobs got longer and a lot funnier.</dd></div>
+<div><dt>Mom's thought can't be read against the window</dt><dd>The window dims while she thinks it, and the sentence stays until there was time to read it.</dd></div>
+<div class="long"><dt>And what stayed</dt><dd>The Tab key that takes over, the words that fall apart, and the long pauses. They're uncomfortable, and they're meant to be.</dd></div>
+</dl>
+</div>
+<details class="rest">
+<summary>Keep reading: the phone call, the grades and three hundred applications</summary>
 <div class="bal">
 <div>
 <h3>Whatever you say, it comes out as "I'm fine"</h3>
@@ -381,18 +448,6 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <p>The answers are paper, and the paper rises. In the corner a number counts down from 90: the days of unemployment a student visa allows after graduation. Once the paper is over the roof of the cage, it turns out that the door was never locked.</p>
 </div>
 <figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="img/bs-letters.jpg" aria-label="A pale canary in a cage on a sea of paper throws paper planes in all directions, each with a job on it: level designer, boba shaker, parrot keeper. Polite refusals come down, the paper rises over the cage, and the counter says 300 sent, 299 replies"><source media="(prefers-reduced-motion: no-preference)" src="media/birds-still-sing-letters.mp4" type="video/mp4"></video></div><figcaption>300 sent, 299 replies.</figcaption></figure>
-</div>
-<div class="board">
-<h3>What the first playthroughs turned up, and what changed</h3>
-<dl class="said">
-<div class="long"><dt>Going back and forth in the mine, not knowing what's next</dt><dd>You could fly past Parrot 1.0 and on through the bad air, while the story was waiting for it. Now the bad air turns you back alone, with a cough and a tune from behind. After 12 seconds without progress the right place calls, after 24 a light flies ahead, and only after 40 there's a line of text, which can be closed.</dd></div>
-<div><dt>Did it hear me?</dt><dd>Three circles over a sleeping bird count the notes it has heard. A wrong note shows up where it was sung, and R plays the phrase again.</dd></div>
-<div><dt>Is it still playing, or is it my turn?</dt><dd>A small sign in the corner says which, and it shakes when a key does nothing.</dd></div>
-<div><dt>The class sounds like rustling paper</dt><dd>It was noise. Now nine small birds sing the week's phrase together, and the choir thins out as machines take the seats.</dd></div>
-<div><dt>Why do all the letters fly the same way?</dt><dd>They go everywhere now, and the bird spins to throw them. The list of jobs got longer and a lot funnier.</dd></div>
-<div><dt>Mom's thought can't be read against the window</dt><dd>The window dims while she thinks it, and the sentence stays until there was time to read it.</dd></div>
-<div class="long"><dt>And what stayed</dt><dd>The Tab key that takes over, the words that fall apart, and the long pauses. They're uncomfortable, and they're meant to be.</dd></div>
-</dl>
 </div>
 <div class="two stand">
 <h3>Written twice</h3>
@@ -419,6 +474,7 @@ ol.steps b{display:block;font-family:"Alegreya Sans",sans-serif}
 <figure><div class="shot"><img src="img/bs-you.jpg" width="1200" height="675" loading="lazy" alt="The bottom of the shaft. The cage hangs still in the dark, and next to it stands one last word: YOU"></div><figcaption>The last name on the wall.</figcaption></figure>
 <figure><div class="shot"><img src="img/bs-dawn.jpg" width="1200" height="675" loading="lazy" alt="Night. A small glowing canary in front of a cliff with birds of all colours on its ledges, and hundreds of lights that answer in the dark"></div><figcaption>Hundreds of others, singing back.</figcaption></figure>
 </div>
+</details>
 </div></section>
 <script>
 // the loops load and play only while they are on screen; a click pauses them
@@ -455,7 +511,7 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <section id="borrowed-light" class="band"><div class="wrap">
 <div class="head">
 <div>
-<p class="lab">Browser game and Unity project</p>
+<p class="lab">Browser game and Unity project · solo · Dec 2026</p>
 <h2>Borrowed Light</h2>
 <p>A little ghost has one lantern and a lake full of lost fireflies. Put the lantern down and a bridge rises out of the water. Call it back and the bridge sinks behind you. In Chinese the game is called <span lang="zh-CN">借光</span>.</p>
 </div>
@@ -486,6 +542,8 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 </div>
 <figure><div class="shot"><img loading="lazy" src="play/borrowed-light/gallery/night-ferry.webp" width="1440" height="810" alt="Two pink lotuses glow on a broad lake, with a ghost on the left, the red gate on the right and five fireflies to find."></div><figcaption>Night Ferry, crossing 18. Both pink bridges rise together.</figcaption></figure>
 </div>
+<details class="rest">
+<summary>Keep reading: the trip back, the red bridge and the River Letters</summary>
 <div class="bal voyage">
 <fieldset>
 <legend>Compare the two journeys across the same stretch of water</legend>
@@ -518,6 +576,7 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <p>There’s a boat in each chapter. The shortest delivery in Star Wells takes eleven placements, compared with five for a direct crossing. Each route keeps its own record, so there’s a reason to try both.</p>
 </div>
 </div>
+</details>
 </div></section>
 <!-- /borrowed-light -->
 
@@ -591,6 +650,8 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <style>
 .stackfig{display:grid;gap:16px}
 </style>
+<details class="rest">
+<summary>Keep reading: Last Call, the Pact and the interface</summary>
 <div class="pact">
 <div>
 <p class="lab">The newest mode</p>
@@ -666,14 +727,15 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <figure style="margin:0"><div class="shot"><img src="img/rwg-gallery.jpg" width="1600" height="900" loading="lazy" alt="Spirit gallery: the Hermit miniature beside its card art, its power and a table tip"></div><figcaption>The spirit gallery: turn a figure, read its card and a table tip.</figcaption></figure>
 </div>
 </div>
+</details>
 </div></section>
 
 <section id="levels" class="band"><div class="wrap">
 <div class="head"><div><p class="lab">Level design</p><h2>One lighthouse, two levels</h2><p>The same tower, built twice: a quiet story you read from the rooms in Unreal, then a co-op physics scramble up the same stairs in Unity.</p></div></div>
 
-<article class="lvl">
+<article class="lvl" id="last-signal">
 <div>
-<p class="lab">Level and narrative design · Unreal Engine 5.8 · about 15 minutes, no dialogue</p>
+<p class="lab">Level and narrative design · solo · Dec 2026 · Unreal Engine 5.8 · about 15 minutes, no dialogue</p>
 <h3>The Last Signal</h3>
 <p class="lede">The keeper of Lantern Station 7 is gone. You are the technician sent to restart his light, and the building is the only witness.</p>
 </div>
@@ -701,9 +763,9 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 </div>
 </article>
 
-<article class="lvl">
+<article class="lvl" id="storm-night">
 <div>
-<p class="lab">Game and level design · Unity 6.6, C# · 1 to 4 players, local split screen</p>
+<p class="lab">Game and level design · solo · Dec 2026 · Unity 6.6, C# · 1 to 4 players, local split screen</p>
 <h3>Storm Night</h3>
 <p class="lede">Same tower, opposite game. Typhoon night: you and your friends are the last keepers. Haul fuel 17 m up a spiral stair and keep the light burning until dawn.</p>
 </div>
@@ -821,7 +883,7 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 </style>
 <section id="ui" class="band"><div class="wrap">
 <div class="head"><div><p class="lab">Plugins, websites &amp; tools</p><h2>Plugins, sites and tools I built</h2><p>A Hearthstone Deck Tracker plugin, a Chrome extension, websites and bookmarklets: state, saving and input, not just layout.</p></div></div>
-<article class="card wide">
+<article class="card wide" id="tavern-tutor">
 <div class="panel" role="img" aria-label="Example of the Tavern Tutor panel: a turn plan with Gold left after each step, and two cards scored with labelled parts that add up to the total">
 <pre><b>Turn 7 · Tavern 4 · 10 gold</b> · next turn 11
 Plan: Dragons
@@ -863,7 +925,7 @@ Heads-up: 3 others build Dragon; its cards will be scarce
 <p>A drawing app with markers, stickers and custom sticker tools. Every stroke is stored as a command, so undo and redo replay history, and Export redraws the same commands at twice the size for a 1600 × 1000 PNG.</p>
 <a class="more" href="https://michaelypp.github.io/WaytoDraw/">Open Way to Draw</a>
 </div></article>
-<article class="card"><div class="body">
+<article class="card" id="cozy-coffee"><div class="body">
 <h3>Cozy Coffee</h3>
 <p class="meta">TypeScript · solo · Nov 2026</p>
 <p>An incremental game about growing a coffee corner into an empire. Five producer types (each purchase raises that producer's next price by 15%), milestones, autosave every five seconds and up to eight hours of offline income.</p>
@@ -896,6 +958,7 @@ Heads-up: 3 others build Dragon; its cards will be scarce
 <p>Playing competitive games at a high level shapes how I design: I notice when a rule creates a dominant strategy, and I care about what a player can read at a glance in a fast moment.</p>
 <div class="contact">
 <span>Email: <a href="mailto:michaelypyp@gmail.com">michaelypyp@gmail.com</a></span>
+<span>Resume: <a href="resume/Michael_Pu_Yang_Resume.pdf">PDF, one page</a></span>
 <span>GitHub: <a href="https://github.com/Michaelypp">github.com/Michaelypp</a></span>
 <span>LinkedIn: <a href="https://www.linkedin.com/in/michael-pu-yang-828364408">linkedin.com/in/michael-pu-yang-828364408</a></span>
 </div>
