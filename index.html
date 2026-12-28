@@ -116,7 +116,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--cy)}
 <ul>
 <li><a href="#lake">What the Lake Remembers</a><a class="play" href="https://michaelypp.github.io/lake-believe/">Play</a><span>Photograph the past, then stand on what you caught.</span></li>
 <li><a href="#birds">The Birds Still Sing</a><a class="play" href="https://michaelypp.github.io/birds-still-sing/">Play</a><span>A fifteen-minute story played with five notes.</span></li>
-<li><a href="#borrowed-light">Borrowed Light</a><a class="play" href="play/borrowed-light/">Play</a><span>One lantern, thirty-six crossings.</span></li>
+<li><a href="#borrowed-light">Borrowed Light</a><a class="play" href="play/borrowed-light/">Play</a><span>One lantern, forty-two crossings.</span></li>
 </ul>
 </div>
 </div>
@@ -495,6 +495,7 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 #borrowed-light .facts{margin:28px 0 clamp(36px,4vw,52px)}
 #borrowed-light .two{gap:clamp(14px,2vw,28px)}
 #borrowed-light .two h3{grid-column:1/-1;margin-bottom:0}
+#borrowed-light .two-lights{margin-bottom:clamp(40px,5vw,72px)}
 #borrowed-light .two figure{align-self:start}
 #borrowed-light .two strong{color:var(--gold)}
 #borrowed-light .bal p:last-child{margin-bottom:0}
@@ -513,19 +514,29 @@ addEventListener('DOMContentLoaded', () => document.querySelectorAll('#birds vid
 <div>
 <p class="lab">Browser game and Unity project · solo · Dec 2026</p>
 <h2>Borrowed Light</h2>
-<p>A little ghost has one lantern and a lake full of lost fireflies. Put the lantern down and a bridge rises out of the water. Call it back and the bridge sinks behind you. In Chinese the game is called <span lang="zh-CN">借光</span>.</p>
+<p>A little ghost finds Grandma’s lantern on the last ferry home. It still smells of ginger. Set it down and a bridge rises out of the water. Call it back and the bridge sinks behind you. In Chinese the game is called <span lang="zh-CN">借光</span>.</p>
 </div>
 <div class="btns">
 <a class="btn main" href="play/borrowed-light/">Play in the browser</a>
+<a class="btn" href="play/borrowed-light/?story=two-lights">Play Two Lights</a>
 </div>
 </div>
 <figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="play/borrowed-light/gallery/poster.jpg" aria-label="A ghost crosses Naihe Bridge, calls a firefly back through two mirrors and lights a paper boat to receive a letter."><source media="(prefers-reduced-motion: no-preference)" src="play/borrowed-light/gallery/crossings.mp4" type="video/mp4"></video></div><figcaption>Naihe Bridge, two puzzles from Borrowed Flame and the first of five River Letters. Click the video to pause or resume.</figcaption></figure>
 <dl class="facts">
 <div><dt>Plays on</dt><dd>Desktop browsers with WebGL 2. Press L for Chinese or English.</dd></div>
-<div><dt>Length</dt><dd>36 crossings across six chapters. Each puzzle saves its own progress.</dd></div>
+<div><dt>Length</dt><dd>42 crossings in seven chapters. Two Lights also plays on its own.</dd></div>
 <div><dt>Played with</dt><dd>Click to walk, right-click for the lantern. WASD and Space work too.</dd></div>
 <div><dt>Built with</dt><dd>Unity 6, C# and custom shaders</dd></div>
 </dl>
+<div class="bal two-lights">
+<figure><div class="shot"><video class="onsight" muted loop playsinline preload="none" width="1280" height="720" poster="play/borrowed-light/gallery/window.webp" aria-label="A child raises one lantern from a boat. Two lights come on above a noodle shop. In the puzzle, a little ghost keeps the first light burning."><source media="(prefers-reduced-motion: no-preference)" src="play/borrowed-light/gallery/two-lights.mp4" type="video/mp4"></video></div><figcaption>Two Lights. The last ferry and the first of six puzzles. Click to pause or resume.</figcaption></figure>
+<div>
+<h3>Will you wait up?</h3>
+<p>At seven, you held up a lantern from the last ferry. One light meant “Will you wait up?” Two in the window above Grandma’s noodle shop meant “I’ll wait.” Seven summers after her funeral, you’re back at the landing.</p>
+<p>For the first six chapters you learn to take the light away when you need it somewhere else. I wanted that same gesture to feel different here. Call the lantern back and your seven-year-old self stays on the stone, holding a second light.</p>
+<p>Try it at the violet rings. Then see what happens when you’re the one upstairs.</p>
+</div>
+</div>
 <div class="two">
 <h3>What does the dark hold up?</h3>
 <div><p>Look at the two blue planks beside the ghost. They need darkness. Set the lantern right beside them and the gold plank at the far end comes up, but the path to it sinks.</p></div>
