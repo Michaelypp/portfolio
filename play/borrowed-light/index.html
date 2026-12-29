@@ -24,17 +24,17 @@ progress{accent-color:#ffbc67;width:210px;height:6px}
 <div id="loading"><i></i><h1>BORROWED LIGHT</h1><progress max="1" aria-label="Loading the lake"></progress><span id="status" role="status">Lighting the lanterns…</span></div>
 <div id="turn">Turn your device sideways for a wider view.</div>
 </main>
-<script src="Build/0182bd55bb2346804935148e52ad351b.loader.js"></script>
+<script src="Build/855daef627498d9e7f4101f8b20e3477.loader.js"></script>
 <script>
 const canvas=document.getElementById("game");
 canvas.addEventListener("contextmenu",e=>e.preventDefault());
 createUnityInstance(canvas,{
-  dataUrl:"Build/a598fd0f1a4467cbc0a01538f87f0ddc.data.unityweb",
+  dataUrl:"Build/5ea0fb09e793c9e52082080c5f4daaa0.data.unityweb",
   frameworkUrl:"Build/181278914e3b3d5a8e5c72d816e826db.framework.js.unityweb",
-  codeUrl:"Build/a13a98242e75dec36629a6d7c1de663c.wasm.unityweb",
+  codeUrl:"Build/14148718a59772f5d5179e44fcbc3869.wasm.unityweb",
   streamingAssetsUrl:"StreamingAssets",
   autoSyncPersistentDataPath:true,
-  companyName:"Paper Ferry",productName:"Borrowed Light",productVersion:"1.9",
+  companyName:"Paper Ferry",productName:"Borrowed Light",productVersion:"1.10",
   devicePixelRatio:Math.min(devicePixelRatio,1.5,1600/canvas.clientWidth)
 },p=>document.querySelector("progress").value=p).then(()=>{
   document.getElementById("loading").remove();
